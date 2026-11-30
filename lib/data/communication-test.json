@@ -1,0 +1,708 @@
+{
+  "test_id": "communication-type",
+  "test_version": "1.0.0",
+  "title": "Bài test “Type giao tiếp của bạn”",
+  "subtitle": "The LifeSkill Hub · Module 1 của lộ trình giao tiếp",
+  "seo": {
+    "meta_title": "Bài test “Type giao tiếp của bạn” — The LifeSkill Hub",
+    "meta_description": "20 tình huống đời thường giúp bạn nhận diện type giao tiếp chính, điểm mù, hồ sơ phản ứng theo 5 bối cảnh và module nên ưu tiên rèn luyện.",
+    "og_title": "Type giao tiếp của bạn là gì? — Bài test 20 tình huống đời thường",
+    "og_description": "Có một tin nhắn chỉ vỏn vẹn ba chữ: “Ừ, không sao.” Cùng khám phá cách bạn thường phản ứng trong công việc, bạn bè, gia đình, người yêu và mạng xã hội.",
+    "og_image": "https://thelifeskillhub.com/asset/vn_talkshow_communication.png",
+    "canonical_url": "https://thelifeskillhub.com/type-giao-tiep"
+  },
+  "intro": {
+    "story_paragraphs": [
+      "Có một tin nhắn chỉ vỏn vẹn ba chữ: “Ừ, không sao.” Người gửi thì đang thấy lòng nghẹn lại, còn người nhận thì thở phào vì tưởng mọi chuyện đã ổn. Cùng một dòng chữ, hai người hiểu hai câu chuyện khác nhau. Điều gì khiến có lúc ta nói “không sao” khi trong lòng đầy chuyện, và có lúc lại nói nhiều hơn điều mình định nói?",
+      "Bài test này không chấm đúng hay sai. Nó chỉ giúp bạn nhìn lại cách mình thường phản ứng khi giao tiếp."
+    ],
+    "highlights": [
+      "📝 20 tình huống đời thường: công việc, bạn bè, gia đình, người yêu, mạng xã hội",
+      "⏱️ Khoảng 7–10 phút",
+      "🎯 Kết quả cho bạn biết type giao tiếp chính, điểm mù và module nên ưu tiên",
+      "🤍 Không có đáp án đúng hay sai"
+    ]
+  },
+  "instructions": [
+    "Hãy chọn cách bạn thường làm trong thực tế, kể cả khi đó chưa phải cách bạn tự hào nhất.",
+    "Không lựa chọn nào tốt hơn hay tệ hơn. Mỗi lựa chọn đều có lý do hợp lý của nó.",
+    "Nếu phân vân, hãy nhớ lại lần gần nhất bạn gặp tình huống tương tự, đừng chọn cách bạn nghĩ mình nên làm.",
+    "Nếu không lựa chọn nào giống hoàn toàn, hãy chọn cái gần nhất."
+  ],
+  "scoring_config": {
+    "type_order": ["T", "Q", "H", "G"],
+    "secondary_max_gap": 2,
+    "secondary_template": "Bạn thiên về {primary}, nhưng cũng có xu hướng {secondary}.",
+    "bias_notice_hg_threshold": 7,
+    "bias_notice_text": "Bạn rõ ràng ở nhiều tình huống, nhưng vẫn có những bối cảnh bạn phản ứng khác. Xem hồ sơ theo bối cảnh bên dưới.",
+    "context_deviation_heading": "Bối cảnh bạn dễ lệch khỏi sự rõ ràng nhất"
+  },
+  "types": {
+    "T": {
+      "code": "T",
+      "short_name": "Thụ động",
+      "persona_name": "Người giữ hòa khí",
+      "display_title": "🕊️ Người giữ hòa khí (Thụ động)",
+      "emoji": "🕊️",
+      "description": "Bạn đặt sự yên ổn của mối quan hệ lên trước nhu cầu của chính mình.",
+      "strengths": "tinh tế với cảm xúc người khác; biết nhường nhịn và hạn chế xung đột; người xung quanh thường thấy dễ chịu khi ở bên bạn",
+      "blind_spots": "nhu cầu của bạn thường không được nghe thấy; điều dồn nén lâu ngày có thể thành mệt mỏi hoặc bùng nổ bất ngờ; người khác khó biết khi bạn đang quá tải",
+      "underlying_thoughts": "“Nói ra thì người ta sẽ không thích mình.” · “Mình chịu được, đừng làm phiền ai.” · “Từ chối là ích kỷ.”",
+      "recommended_modules": "Module 4 (Diễn đạt rõ ràng, có cấu trúc), sau đó Module 5",
+      "message": "Biết nhường là một điểm mạnh. Điều cần luyện là nhường khi chính bạn chọn nhường, chứ không phải vì không dám nói."
+    },
+    "H": {
+      "code": "H",
+      "short_name": "Hung hăng",
+      "persona_name": "Người lên tiếng mạnh mẽ",
+      "display_title": "🔥 Người lên tiếng mạnh mẽ (Hung hăng)",
+      "emoji": "🔥",
+      "description": "Bạn không ngại nói ra và thường lên tiếng ngay khi thấy điều gì đó chưa công bằng.",
+      "strengths": "dám bảo vệ bản thân và người khác; nhạy với sự bất công; thẳng thắn, hiệu quả khi cần quyết định nhanh",
+      "blind_spots": "phản ứng nhanh dễ khiến người đối diện phòng thủ; có thể thắng cuộc tranh luận nhưng mất đi sự kết nối; đôi khi đáp lại trước khi nghe hết",
+      "underlying_thoughts": "“Không đáp lại thì mình sẽ bị xem nhẹ.” · “Phải giành thế chủ động trước.” · “Im lặng nghĩa là chấp nhận.”",
+      "recommended_modules": "Module 3 (Lắng nghe chủ động) và Module 5 (Điều tiết cảm xúc và đồng cảm)",
+      "message": "Sức mạnh của bạn đến từ việc bạn quan tâm. Khi thêm một nhịp dừng, điều bạn nói sẽ dễ được lắng nghe hơn."
+    },
+    "G": {
+      "code": "G",
+      "short_name": "Thụ động–gián tiếp",
+      "persona_name": "Người nói bằng ẩn ý",
+      "display_title": "🌫️ Người nói bằng ẩn ý (Thụ động–gián tiếp)",
+      "emoji": "🌫️",
+      "description": "Bạn tránh đối đầu trực diện và thường để cảm xúc lộ ra qua sự im lặng, ẩn ý hoặc thay đổi thái độ.",
+      "strengths": "tinh ý và khéo léo; giữ được thể diện cho cả hai bên; hạn chế những cuộc cãi vã gay gắt",
+      "blind_spots": "điều bạn thật sự muốn thường không đến được người nghe; sự im lặng dễ bị hiểu sai; bất mãn tích tụ âm thầm khiến mối quan hệ nguội dần",
+      "underlying_thoughts": "“Nói thẳng thì bất lịch sự, người thân thì phải tự hiểu.” · “Mình không nói nhưng họ nên nhận ra.” · “Xung đột trực diện thì mất hết.”",
+      "recommended_modules": "Module 4 và Module 5",
+      "message": "Sự tinh tế là điểm mạnh của bạn. Hãy để nó giúp bạn chọn cách nói rõ ràng thay vì chờ người khác đoán."
+    },
+    "Q": {
+      "code": "Q",
+      "short_name": "Quyết đoán",
+      "persona_name": "Người rõ ràng và tôn trọng",
+      "display_title": "⚖️ Người rõ ràng và tôn trọng (Quyết đoán)",
+      "emoji": "⚖️",
+      "description": "Bạn nói được nhu cầu và ranh giới của mình mà vẫn để ý đến cảm xúc của người đối diện.",
+      "strengths": "nói rõ điều mình cần mà vẫn tôn trọng; tạo cảm giác an toàn và đáng tin; xử lý bất đồng mà ít làm tổn thương nhau",
+      "blind_spots": "dễ kỳ vọng người khác hiểu ngay khi mình đã nói rõ; đôi lúc quên rằng thời điểm và trạng thái của người nghe cũng quan trọng; khi áp lực cao, bạn có thể trượt sang một kiểu phản ứng khác",
+      "underlying_thoughts": "“Mình nói rõ rồi, họ phải hiểu.” · “Nói thẳng luôn là cách tốt nhất.”",
+      "recommended_modules": "Module 3 để mở rộng, Module 5 để giữ vững khi căng thẳng",
+      "message": "Quyết đoán không có nghĩa là lúc nào cũng làm được. Hãy chú ý những bối cảnh khiến bạn lệch khỏi kiểu này."
+    }
+  },
+  "result_common": {
+    "cta_text": "Khám phá vì sao bạn giao tiếp như vậy → Module 2",
+    "cta_target": "#tu-van-1-1",
+    "disclaimer": "Type chỉ là xu hướng theo bối cảnh, không phải nhãn cố định. Bài test là công cụ tự nhận thức, không thay thế tư vấn chuyên môn."
+  },
+  "contexts": [
+    {
+      "id": "cong_viec",
+      "label": "Công việc",
+      "question_ids": ["q1", "q6", "q11", "q16"]
+    },
+    {
+      "id": "ban_be",
+      "label": "Bạn bè",
+      "question_ids": ["q2", "q7", "q12", "q17"]
+    },
+    {
+      "id": "gia_dinh",
+      "label": "Gia đình",
+      "question_ids": ["q3", "q8", "q13", "q18"]
+    },
+    {
+      "id": "nguoi_yeu",
+      "label": "Người yêu",
+      "question_ids": ["q4", "q9", "q14", "q19"]
+    },
+    {
+      "id": "mang_xa_hoi",
+      "label": "Mạng xã hội, nhắn tin",
+      "question_ids": ["q5", "q10", "q15", "q20"]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "number": 1,
+      "context_id": "cong_viec",
+      "context_label": "Công việc",
+      "prompt": "Dự án nhóm vừa xong. Trong buổi họp tổng kết với sếp, một đồng nghiệp trình bày phần ý tưởng bạn đã nghĩ ra như thể là của họ. Họ không nói dối hẳn, chỉ là không nhắc đến bạn. Hai người sắp làm chung dự án tiếp theo.",
+      "options": [
+        {
+          "id": "q1_1",
+          "text": "Mình im lặng và gật đầu theo. Dự án còn dài, mình nghĩ không đáng đánh đổi sự yên ổn của cả nhóm vì một lần như vậy.",
+          "type": "T"
+        },
+        {
+          "id": "q1_2",
+          "text": "Cuối buổi mình nhắn riêng: “Phần ý tưởng đó mình có đóng góp, lần sau trình bày bạn nhắc giúp mình nha.” Mình biết có thể hơi gượng, nhưng mình muốn nói ngay.",
+          "type": "Q"
+        },
+        {
+          "id": "q1_3",
+          "text": "Mình chen vào ngay trong buổi họp: “Phần này là của mình mà.” Nếu để qua, sếp sẽ mặc định công là của người đó.",
+          "type": "H"
+        },
+        {
+          "id": "q1_4",
+          "text": "Mình cười và nói đùa “Ý tưởng hay quá ha”, rồi từ lần sau chỉ đưa ý tưởng khi có mặt sếp, còn trong nhóm thì chia sẻ ít hơn.",
+          "type": "G"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "number": 2,
+      "context_id": "ban_be",
+      "context_label": "Bạn bè",
+      "prompt": "Một người bạn thân thường xuyên nhờ bạn việc này việc kia: chở đi, mượn tiền nhỏ, nghe tâm sự đến khuya. Hôm nay bạn đang rất kiệt sức thì họ lại nhắn nhờ tiếp. Bạn biết họ đang thật sự gặp khó, nhưng bạn cũng thấy mình đang bị lấy đi quá nhiều.",
+      "options": [
+        {
+          "id": "q2_1",
+          "text": "Mình nhận lời. Bạn đang khó khăn, từ chối thì mình thấy có lỗi, còn mệt thì mình chịu được.",
+          "type": "T"
+        },
+        {
+          "id": "q2_2",
+          "text": "Mình trả lời chậm, nhắn “để xem nha” rồi mong họ tự tìm cách khác. Nếu họ hỏi lại thì mình viện cớ bận.",
+          "type": "G"
+        },
+        {
+          "id": "q2_3",
+          "text": "Mình nhắn thẳng: “Lúc nào cũng nhờ mình, mình đâu phải dịch vụ của bạn.” Mình nói vậy vì đã nhịn quá lâu rồi.",
+          "type": "H"
+        },
+        {
+          "id": "q2_4",
+          "text": "Mình nói thật: “Hôm nay mình kiệt sức nên không giúp được. Mình vẫn muốn giúp bạn, để mình xem hôm nào rảnh nhé.” Dù hơi áy náy, mình thấy cần giữ sức của mình.",
+          "type": "Q"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "number": 3,
+      "context_id": "gia_dinh",
+      "context_label": "Gia đình",
+      "prompt": "Trong bữa cơm gia đình, mẹ so sánh bạn với con của họ hàng: “Con nhà người ta đã mua được xe, còn con thì…” Mọi người đều đang nhìn bạn. Bạn biết mẹ nói vì lo cho mình, nhưng bạn vẫn thấy tổn thương.",
+      "options": [
+        {
+          "id": "q3_1",
+          "text": "Mình đáp lại ngay: “Vậy mẹ qua nhà người ta mà làm con đi.” Mình không muốn bị nói như vậy trước mặt người khác nữa.",
+          "type": "H"
+        },
+        {
+          "id": "q3_2",
+          "text": "Mình cười nhạt, ăn nhanh rồi viện lý do vào phòng. Mấy ngày sau mình ít kể chuyện công việc với mẹ hơn.",
+          "type": "G"
+        },
+        {
+          "id": "q3_3",
+          "text": "Mình im lặng, cúi đầu ăn tiếp. Mẹ lớn tuổi, nói ra chỉ làm bữa cơm căng thẳng, mình thấy mình chịu được.",
+          "type": "T"
+        },
+        {
+          "id": "q3_4",
+          "text": "Mình đợi bữa cơm xong rồi nói riêng: “Mẹ so sánh như vậy làm con buồn. Con biết mẹ lo, nhưng mẹ nói cách khác được không?” Mình biết mẹ có thể phản ứng, nhưng mình vẫn muốn nói.",
+          "type": "Q"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "number": 4,
+      "context_id": "nguoi_yeu",
+      "context_label": "Người yêu",
+      "prompt": "Người yêu bạn đã hai lần liên tiếp hẹn rồi đến trễ gần một tiếng, và lần nào cũng chỉ nhắn “xin lỗi nha”. Lần này bạn ngồi chờ ở quán, thấy mình bị xem nhẹ. Họ vừa đến, mặt mệt mỏi vì vừa tăng ca xong.",
+      "options": [
+        {
+          "id": "q4_1",
+          "text": "Mình nói luôn: “Lần thứ hai rồi đó. Bạn có coi thời gian của mình ra gì không?” Để lần này qua thì sẽ còn lần sau.",
+          "type": "H"
+        },
+        {
+          "id": "q4_2",
+          "text": "Mình để họ ngồi xuống, uống nước, rồi nói: “Mình hiểu bạn mệt. Nhưng bị trễ hai lần liên tục làm mình thấy không được ưu tiên. Mình muốn tụi mình tìm cách khác.” Mình lo họ sẽ thấy mình khó tính.",
+          "type": "Q"
+        },
+        {
+          "id": "q4_3",
+          "text": "Mình cười và nói “Không sao đâu”. Họ đã mệt rồi, mình nói ra thì sợ buổi hẹn mất vui.",
+          "type": "T"
+        },
+        {
+          "id": "q4_4",
+          "text": "Mình nói “Không sao” nhưng ít nói chuyện cả buổi, trả lời cụt lủn. Mình mong họ tự nhận ra mình đang không vui.",
+          "type": "G"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "number": 5,
+      "context_id": "mang_xa_hoi",
+      "context_label": "Mạng xã hội, nhắn tin",
+      "prompt": "Bạn nhắn một tin quan trọng trong nhóm chat của lớp hoặc công ty để hỏi ý kiến mọi người. Nhiều người đã xem nhưng không ai trả lời, trong khi họ vẫn nhắn qua lại chuyện khác. Hai ngày trôi qua, việc cần chốt gấp.",
+      "options": [
+        {
+          "id": "q5_1",
+          "text": "Mình nhắn lại, rõ ràng và ngắn: “Mình cần ý kiến của mọi người về việc này trước 5h chiều mai để chốt.” Mình chấp nhận việc có thể bị cho là hối thúc.",
+          "type": "Q"
+        },
+        {
+          "id": "q5_2",
+          "text": "Mình tag thẳng mấy người đã xem: “Xem rồi mà không rep, vậy là sao?” Cứ im như vậy thì việc không bao giờ xong.",
+          "type": "H"
+        },
+        {
+          "id": "q5_3",
+          "text": "Mình đăng một dòng trạng thái ẩn ý kiểu “Có những người chỉ biết xem mà không biết trả lời”, hy vọng mọi người tự nhận ra.",
+          "type": "G"
+        },
+        {
+          "id": "q5_4",
+          "text": "Mình không nhắn nữa, tự làm theo cách mình nghĩ. Mình sợ hỏi lại thì bị cho là phiền hoặc đang ép người khác.",
+          "type": "T"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "number": 6,
+      "context_id": "cong_viec",
+      "context_label": "Công việc",
+      "prompt": "Sếp giao thêm cho bạn một việc ngoài phạm vi, kèm thời hạn gấp, trong lúc bạn đang ngập deadline của dự án chính. Sếp nói “Anh tin em làm được”, và bạn biết đây là cơ hội được ghi nhận. Nhưng nếu nhận thì chất lượng của cả hai việc đều có thể bị ảnh hưởng.",
+      "options": [
+        {
+          "id": "q6_1",
+          "text": "Mình nói: “Em rất muốn nhận, nhưng với deadline hiện tại em sợ cả hai việc đều không đạt. Anh cho em biết việc nào ưu tiên hơn, hoặc dời hạn được không?” Mình hơi lo bị đánh giá là thiếu nhiệt huyết.",
+          "type": "Q"
+        },
+        {
+          "id": "q6_2",
+          "text": "Mình nhận lời. Sếp đã tin mình, từ chối thì mình sợ sếp thất vọng, nên mình sẽ cố thức đêm.",
+          "type": "T"
+        },
+        {
+          "id": "q6_3",
+          "text": "Mình nhận lời nhưng làm việc phụ qua loa, còn việc chính thì cố giữ chất lượng. Mình nghĩ sếp sẽ tự hiểu là mình đang quá tải.",
+          "type": "G"
+        },
+        {
+          "id": "q6_4",
+          "text": "Mình nói thẳng: “Việc nào cũng giao cho em thì em làm sao xuể? Sếp không thấy em đang làm gì à?” Mình cần sếp thấy rõ khối lượng của mình.",
+          "type": "H"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "number": 7,
+      "context_id": "ban_be",
+      "context_label": "Bạn bè",
+      "prompt": "Nhóm bạn thân rủ đi du lịch, chia tiền đều. Bạn biết mình đang eo hẹp và chuyến đi này vượt ngân sách. Cả nhóm đang rất hào hứng, và bạn là người cuối cùng chưa trả lời.",
+      "options": [
+        {
+          "id": "q7_1",
+          "text": "Mình thả icon “haha” rồi nói “để xem lịch mình sao”, đến hạn thì viện lý do bận việc. Mình ngại nói chuyện tiền bạc.",
+          "type": "G"
+        },
+        {
+          "id": "q7_2",
+          "text": "Mình đồng ý đi và chấp nhận ăn uống dè sẻn trong chuyến đó. Mình không muốn làm mất vui cả nhóm.",
+          "type": "T"
+        },
+        {
+          "id": "q7_3",
+          "text": "Mình nhắn riêng bạn trưởng nhóm: “Mình rất muốn đi nhưng ngân sách mình hạn chế. Có phương án nào rẻ hơn không, hoặc mình tham gia một phần được không?” Mình thấy hơi ngại nhưng vẫn nói.",
+          "type": "Q"
+        },
+        {
+          "id": "q7_4",
+          "text": "Mình nói thẳng trong nhóm: “Chọn chỗ đắt vậy, chắc ai cũng rủng rỉnh tiền hết rồi hả?” Mình thấy cả nhóm chưa nghĩ đến người có hoàn cảnh khác.",
+          "type": "H"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "number": 8,
+      "context_id": "gia_dinh",
+      "context_label": "Gia đình",
+      "prompt": "Người anh, chị hoặc em ruột của bạn mượn một khoản tiền khá lớn và nói “sẽ trả sớm”. Nhiều tháng trôi qua, họ không nhắc gì, trong khi bạn đang cần dùng. Ba mẹ thì luôn dặn “anh chị em trong nhà đừng nói chuyện tiền bạc cho mất tình”.",
+      "options": [
+        {
+          "id": "q8_1",
+          "text": "Mình bắt đầu nhắc khéo: “Dạo này mình tiêu nhiều ghê”, “Sắp tới mình cần tiền lắm”. Mình hy vọng họ tự nhớ ra.",
+          "type": "G"
+        },
+        {
+          "id": "q8_2",
+          "text": "Mình nhắn: “Mượn thì phải trả chứ, đừng làm như mình không cần.” Họ tưởng mình dễ dãi nên mới làm vậy.",
+          "type": "H"
+        },
+        {
+          "id": "q8_3",
+          "text": "Mình nhắn riêng: “Mình đang cần khoản đó, bạn dự định trả khi nào?” Mình biết nói chuyện tiền với người nhà khó, nhưng không nói thì mình càng khó chịu.",
+          "type": "Q"
+        },
+        {
+          "id": "q8_4",
+          "text": "Mình không nhắc. Mình tự xoay xở bằng cách khác, vì là người nhà mà đòi thì mình thấy mình nhỏ nhen.",
+          "type": "T"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "number": 9,
+      "context_id": "nguoi_yeu",
+      "context_label": "Người yêu",
+      "prompt": "Người yêu bạn thường xuyên đi chơi với bạn bè và ít báo lại, đến khi bạn hỏi mới trả lời. Bạn không muốn kiểm soát ai, nhưng bạn thấy mình ngày càng lo lắng và xa cách. Hôm nay họ lại đi chơi đến khuya mà không nhắn gì.",
+      "options": [
+        {
+          "id": "q9_1",
+          "text": "Mình không hỏi gì, nhắn “chúc vui nha” như bình thường. Mình sợ nói ra thì thành người kiểm soát và họ sẽ thấy ngột ngạt.",
+          "type": "T"
+        },
+        {
+          "id": "q9_2",
+          "text": "Hôm sau mình nói: “Mình không cấm bạn đi chơi. Nhưng một tin nhắn báo thôi cũng giúp mình đỡ lo. Bạn thấy sao?” Mình sợ bị nghĩ là đòi hỏi, nhưng muốn nói rõ.",
+          "type": "Q"
+        },
+        {
+          "id": "q9_3",
+          "text": "Mình gọi liên tục và nhắn: “Bạn đang ở đâu, đi với ai? Trả lời ngay.” Mình cần biết, không thể cứ chờ trong lo lắng mãi được.",
+          "type": "H"
+        },
+        {
+          "id": "q9_4",
+          "text": "Mình đổi trạng thái thành đang buồn, im lặng cả ngày, họ hỏi thì nói “không có gì”. Mình muốn họ tự hiểu mình đang giận.",
+          "type": "G"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "number": 10,
+      "context_id": "mang_xa_hoi",
+      "context_label": "Mạng xã hội, nhắn tin",
+      "prompt": "Một người quen đăng bức ảnh nhóm có bạn trong đó, ảnh bạn trông không đẹp và họ còn gắn thẻ công khai. Họ không có ý xấu, chỉ là không hỏi trước. Nhiều người đã bình luận và thả tim.",
+      "options": [
+        {
+          "id": "q10_1",
+          "text": "Mình lặng lẽ gỡ thẻ và không nhắn gì. Sau đó mình bớt tương tác với họ, mong họ tự hiểu.",
+          "type": "G"
+        },
+        {
+          "id": "q10_2",
+          "text": "Mình để yên và còn thả tim. Chỉ là một bức ảnh, nói ra nghe quá nhạy cảm, mình không muốn làm lớn chuyện.",
+          "type": "T"
+        },
+        {
+          "id": "q10_3",
+          "text": "Mình nhắn riêng: “Ảnh vui nhưng mình chưa thích hình ảnh của mình trong đó lắm. Lần sau bạn hỏi mình trước khi đăng nhé.” Mình ngại nhưng nghĩ nói sớm thì tốt hơn.",
+          "type": "Q"
+        },
+        {
+          "id": "q10_4",
+          "text": "Mình bình luận công khai: “Ảnh xấu vậy mà cũng đăng? Gỡ đi.” Họ đăng mà không hỏi thì mình có quyền yêu cầu ngay.",
+          "type": "H"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "number": 11,
+      "context_id": "cong_viec",
+      "context_label": "Công việc",
+      "prompt": "Trong buổi họp, một người cùng cấp với bạn góp ý rất gay gắt về phần việc của bạn, trước mặt cả nhóm. Điểm họ nêu ra có phần đúng, nhưng cách nói khiến bạn thấy bị hạ thấp. Mọi người im lặng chờ phản ứng của bạn.",
+      "options": [
+        {
+          "id": "q11_1",
+          "text": "Mình nói: “Mình đồng ý với điểm đầu và sẽ chỉnh. Ở điểm sau mình muốn trao đổi thêm, và mong mình góp ý với nhau nhẹ nhàng hơn.” Mình biết lúc đó khá căng.",
+          "type": "Q"
+        },
+        {
+          "id": "q11_2",
+          "text": "Mình phản bác ngay từng điểm một, chỉ ra chỗ họ cũng làm chưa tốt. Nếu không đáp lại, người ta sẽ nghĩ mình dễ bị chê.",
+          "type": "H"
+        },
+        {
+          "id": "q11_3",
+          "text": "Mình gật đầu, nói “Cảm ơn góp ý nha, quý quá” bằng giọng hơi mỉa, rồi sau buổi họp chỉ nói chuyện công việc với họ ở mức tối thiểu.",
+          "type": "G"
+        },
+        {
+          "id": "q11_4",
+          "text": "Mình nói “Dạ vâng, mình sẽ sửa” rồi ghi chép. Họ nói cũng có lý, mình không nên phản ứng nhiều.",
+          "type": "T"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "number": 12,
+      "context_id": "ban_be",
+      "context_label": "Bạn bè",
+      "prompt": "Bạn thân của bạn hay kể lại chuyện cũ của bạn (một chuyện bạn từng rất xấu hổ) như chuyện cười trong các buổi tụ họp. Mọi người cười, họ cũng cười, và không có ác ý rõ ràng. Nhưng lần nào bạn cũng thấy khó chịu, và hôm nay có cả người mới quen trong nhóm.",
+      "options": [
+        {
+          "id": "q12_1",
+          "text": "Mình cười theo cho qua. Nói ra thì có vẻ mình quá nhạy cảm và làm mất không khí.",
+          "type": "T"
+        },
+        {
+          "id": "q12_2",
+          "text": "Mình nói đùa lại bằng cách kể một chuyện xấu hổ của họ, “cho công bằng”. Mình hy vọng họ hiểu cảm giác đó.",
+          "type": "G"
+        },
+        {
+          "id": "q12_3",
+          "text": "Mình ngắt lời ngay giữa chừng: “Thôi đủ rồi, đừng lôi chuyện đó ra nữa.” Mình nói to vì đã chịu đựng nhiều lần.",
+          "type": "H"
+        },
+        {
+          "id": "q12_4",
+          "text": "Mình nhẹ nhàng nói ngay lúc đó: “Chuyện này mình không thích kể lắm.” Rồi sau đó nhắn riêng nói rõ hơn. Mình hơi lo họ sẽ thấy ngại.",
+          "type": "Q"
+        }
+      ]
+    },
+    {
+      "id": "q13",
+      "number": 13,
+      "context_id": "gia_dinh",
+      "context_label": "Gia đình",
+      "prompt": "Ba mẹ muốn bạn theo một hướng nghề nghiệp mà họ cho là ổn định, trong khi bạn muốn thử một con đường khác nhiều rủi ro hơn. Họ nói “Ba mẹ lo cho con thôi, con cứ nghe đi”. Bạn biết họ đã hy sinh rất nhiều cho mình.",
+      "options": [
+        {
+          "id": "q13_1",
+          "text": "Mình nói thẳng: “Đây là cuộc đời con, ba mẹ đừng can thiệp nữa.” Nếu mình không cứng rắn thì họ sẽ quyết thay mình mãi.",
+          "type": "H"
+        },
+        {
+          "id": "q13_2",
+          "text": "Mình gật đầu cho ba mẹ yên tâm, nhưng âm thầm chuẩn bị theo hướng của mình và không kể gì, đến khi quyết xong mới cho biết.",
+          "type": "G"
+        },
+        {
+          "id": "q13_3",
+          "text": "Mình nghe theo. Ba mẹ đã hy sinh nhiều, mình thấy mình nợ họ sự yên tâm, và tự nhủ có thể thử hướng của mình sau.",
+          "type": "T"
+        },
+        {
+          "id": "q13_4",
+          "text": "Mình nói: “Con hiểu ba mẹ lo. Con muốn thử hướng này trong một năm với kế hoạch cụ thể, nếu không ổn con sẽ cân nhắc lại.” Mình biết ba mẹ chưa chắc đồng ý ngay.",
+          "type": "Q"
+        }
+      ]
+    },
+    {
+      "id": "q14",
+      "number": 14,
+      "context_id": "nguoi_yeu",
+      "context_label": "Người yêu",
+      "prompt": "Sau một cuộc cãi vã nhỏ, người yêu bạn buông một câu làm bạn đau: “Bạn lúc nào cũng vậy.” Họ xin lỗi ngay sau đó và nói “Mình lỡ lời thôi, đừng nghĩ nhiều”, nhưng câu nói cứ lởn vởn trong đầu bạn.",
+      "options": [
+        {
+          "id": "q14_1",
+          "text": "Mình nói: “Mình chấp nhận lời xin lỗi, nhưng câu đó làm mình tổn thương và mình muốn nói rõ vì sao.” Mình biết có thể làm không khí nặng nề hơn.",
+          "type": "Q"
+        },
+        {
+          "id": "q14_2",
+          "text": "Mình nói “Không sao đâu” và cố quên. Họ đã xin lỗi rồi, nhắc lại thì có vẻ mình nhỏ nhen và dai dẳng.",
+          "type": "T"
+        },
+        {
+          "id": "q14_3",
+          "text": "Mình nói “Ừ không sao”, nhưng vài ngày sau thỉnh thoảng nhắc lại câu đó như đùa, và đôi lúc bỏ qua tin nhắn của họ.",
+          "type": "G"
+        },
+        {
+          "id": "q14_4",
+          "text": "Mình đáp: “Lỡ lời mà nghe thật lòng quá nhỉ. Bạn nghĩ vậy thật chứ gì?” Mình muốn họ biết lời nói đó nặng thế nào.",
+          "type": "H"
+        }
+      ]
+    },
+    {
+      "id": "q15",
+      "number": 15,
+      "context_id": "mang_xa_hoi",
+      "context_label": "Mạng xã hội, nhắn tin",
+      "prompt": "Bạn đăng một bài chia sẻ quan điểm cá nhân lên mạng. Một người quen vào bình luận phản bác bằng giọng giễu: “Ngây thơ quá, đời không như phim đâu.” Nhiều người khác đang xem.",
+      "options": [
+        {
+          "id": "q15_1",
+          "text": "Mình đáp lại ngay, gay hơn: “Bạn thì biết gì mà nói. Đọc cho kỹ rồi hẵng bình luận.” Để họ nói như vậy thì mọi người sẽ nghĩ mình sai.",
+          "type": "H"
+        },
+        {
+          "id": "q15_2",
+          "text": "Mình trả lời ngắn: “Mình hiểu quan điểm của bạn, mình nghĩ khác. Nếu muốn bàn kỹ hơn mình có thể nói chuyện riêng.” Dù mình thấy khá khó chịu.",
+          "type": "Q"
+        },
+        {
+          "id": "q15_3",
+          "text": "Mình không trả lời, đọc xong thì xóa luôn bài. Mình sợ tranh luận sẽ kéo thêm người vào và mình bị chê.",
+          "type": "T"
+        },
+        {
+          "id": "q15_4",
+          "text": "Mình không bình luận lại, nhưng vài hôm sau đăng một bài ẩn ý về “những người thích phán xét người khác”. Mình hy vọng họ nhận ra.",
+          "type": "G"
+        }
+      ]
+    },
+    {
+      "id": "q16",
+      "number": 16,
+      "context_id": "cong_viec",
+      "context_label": "Công việc",
+      "prompt": "Một đồng nghiệp thường gửi việc cho bạn vào phút cuối, kèm lời nhắn “Nhờ bạn xử lý giúp nhé, gấp lắm!”. Họ dễ mến và hay giúp bạn ở chỗ khác, nên bạn khó nói. Tuần này bạn đã phải ở lại muộn ba hôm.",
+      "options": [
+        {
+          "id": "q16_1",
+          "text": "Mình trả lời “Ok nha” rồi gửi lại muộn hơn mọi lần, để lâu dần họ tự hiểu là không nên nhờ mình gấp.",
+          "type": "G"
+        },
+        {
+          "id": "q16_2",
+          "text": "Mình nhắn thẳng: “Lần nào cũng gấp, bạn lên kế hoạch kiểu gì vậy? Mình không phải người dọn dẹp cho bạn.”",
+          "type": "H"
+        },
+        {
+          "id": "q16_3",
+          "text": "Mình nói: “Mình sẵn lòng giúp, nhưng việc gấp liên tục thì mình quá tải. Lần sau bạn gửi trước một ngày được không?” Mình sợ họ phật ý vì họ cũng từng giúp mình.",
+          "type": "Q"
+        },
+        {
+          "id": "q16_4",
+          "text": "Mình tiếp tục nhận. Họ cũng từng giúp mình, từ chối thì mình thấy có lỗi, và mình tự nhủ cố thêm chút nữa.",
+          "type": "T"
+        }
+      ]
+    },
+    {
+      "id": "q17",
+      "number": 17,
+      "context_id": "ban_be",
+      "context_label": "Bạn bè",
+      "prompt": "Bạn của bạn vừa nhận công việc mới và liên tục khoe thành tích trong nhóm. Lúc đầu bạn mừng cho họ, nhưng dạo này bạn đang thất nghiệp nên thấy hơi chạnh lòng. Họ không biết hoàn cảnh hiện tại của bạn.",
+      "options": [
+        {
+          "id": "q17_1",
+          "text": "Mình nhắn riêng: “Mình mừng cho bạn thật. Dạo này mình đang khó khăn nên nghe nhiều chuyện công việc mình hơi nặng lòng, mình nói để bạn biết thôi.” Mình hơi ngại khi thừa nhận điều đó.",
+          "type": "Q"
+        },
+        {
+          "id": "q17_2",
+          "text": "Mình nói thẳng trong nhóm: “Bạn khoe nhiều quá rồi đó, đủ rồi.” Mình thấy họ vô tâm.",
+          "type": "H"
+        },
+        {
+          "id": "q17_3",
+          "text": "Mình thả icon đều đều nhưng bớt trả lời, rồi lặng lẽ tắt thông báo nhóm. Mình hy vọng họ tự để ý.",
+          "type": "G"
+        },
+        {
+          "id": "q17_4",
+          "text": "Mình vẫn chúc mừng nhiệt tình như thường. Mình không muốn họ thấy mình ghen tị hay làm hỏng niềm vui của họ.",
+          "type": "T"
+        }
+      ]
+    },
+    {
+      "id": "q18",
+      "number": 18,
+      "context_id": "gia_dinh",
+      "context_label": "Gia đình",
+      "prompt": "Bạn sống chung với gia đình và thấy việc nhà phân chia không đều: bạn làm nhiều hơn mà không ai ghi nhận. Hôm nay bạn vừa đi làm về mệt, thấy bồn rửa bát đầy và mọi người đang xem tivi.",
+      "options": [
+        {
+          "id": "q18_1",
+          "text": "Mình nói to: “Cả nhà ngồi đó, chỉ mình làm thôi hả? Đừng bắt mình làm tất cả nữa.”",
+          "type": "H"
+        },
+        {
+          "id": "q18_2",
+          "text": "Mình rửa bát mà cố tình để tiếng lớn, thở dài, rồi vào phòng đóng cửa. Mình mong mọi người tự thấy áy náy.",
+          "type": "G"
+        },
+        {
+          "id": "q18_3",
+          "text": "Mình lặng lẽ rửa hết. Mọi người cũng đi làm mệt, mình nói ra thì dễ thành chuyện lớn.",
+          "type": "T"
+        },
+        {
+          "id": "q18_4",
+          "text": "Mình rửa xong rồi nói: “Dạo này mình làm việc nhà nhiều và hơi mệt. Mình muốn cả nhà chia lại lịch được không?” Mình đoán sẽ có người thấy khó chịu.",
+          "type": "Q"
+        }
+      ]
+    },
+    {
+      "id": "q19",
+      "number": 19,
+      "context_id": "nguoi_yeu",
+      "context_label": "Người yêu",
+      "prompt": "Người yêu bạn đề nghị chuyển sang sống chung, còn bạn chưa thấy sẵn sàng. Họ rất háo hức và đã tìm sẵn một căn hộ. Bạn thương họ, nhưng bạn thấy mọi thứ đang diễn ra nhanh hơn nhịp của mình.",
+      "options": [
+        {
+          "id": "q19_1",
+          "text": "Mình đồng ý đi xem nhà, hy vọng mình sẽ quen dần. Mình không muốn họ thất vọng sau khi đã chuẩn bị nhiều như vậy.",
+          "type": "T"
+        },
+        {
+          "id": "q19_2",
+          "text": "Mình nói: “Mình rất vui vì bạn muốn như vậy, nhưng mình cần thêm thời gian. Mình muốn cùng bạn tìm một mốc phù hợp cho cả hai.” Mình lo họ sẽ buồn.",
+          "type": "Q"
+        },
+        {
+          "id": "q19_3",
+          "text": "Mình cắt ngang: “Sao bạn tự quyết định mà không hỏi mình?” Mình thấy họ đang ép mình vào chuyện đã định sẵn.",
+          "type": "H"
+        },
+        {
+          "id": "q19_4",
+          "text": "Mình nói “để mình suy nghĩ” rồi hay viện cớ bận mỗi lần họ nhắc. Mình mong họ tự hiểu mà không cần phải nói ra.",
+          "type": "G"
+        }
+      ]
+    },
+    {
+      "id": "q20",
+      "number": 20,
+      "context_id": "mang_xa_hoi",
+      "context_label": "Mạng xã hội, nhắn tin",
+      "prompt": "Một người bạn nhắn tin cho bạn lúc nửa đêm, kể chuyện buồn và muốn nói chuyện lâu. Bạn đang buồn ngủ và ngày mai có việc quan trọng. Đây không phải lần đầu: họ thường nhắn vào giờ này.",
+      "options": [
+        {
+          "id": "q20_1",
+          "text": "Mình “seen” mà không trả lời, sáng hôm sau mới nhắn “Hôm qua mình ngủ mất rồi”. Mình hy vọng họ hiểu giờ đó mình không tiện.",
+          "type": "G"
+        },
+        {
+          "id": "q20_2",
+          "text": "Mình ở lại nói chuyện đến khuya. Bạn đang buồn mà bỏ họ thì mình thấy mình vô tâm.",
+          "type": "T"
+        },
+        {
+          "id": "q20_3",
+          "text": "Mình nhắn: “Mình muốn nghe bạn, nhưng giờ mình buồn ngủ và mai có việc. Mai mình gọi lại nói chuyện kỹ nhé?” Mình áy náy nhưng nghĩ vậy là công bằng cho cả hai.",
+          "type": "Q"
+        },
+        {
+          "id": "q20_4",
+          "text": "Mình nhắn thẳng: “Giờ này rồi mà còn nhắn? Bạn có biết ý tứ không?” Nói rõ một lần để họ khỏi lặp lại.",
+          "type": "H"
+        }
+      ]
+    }
+  ]
+}

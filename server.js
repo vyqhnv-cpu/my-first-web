@@ -126,6 +126,11 @@ app.post('/api/send-email', async (req, res) => {
   res.json({ success: true, message: 'Chuỗi email nuôi dưỡng đã tắt.' });
 });
 // Protect admin static folder
+app.get('/admin/communication-test', authMiddleware, (req, res) => {
+  res.setHeader('X-Robots-Tag', 'noindex, nofollow');
+  res.setHeader('Cache-Control', 'no-store, no-cache, must-revalidate');
+  res.sendFile(path.join(__dirname, 'admin', 'communication-test.html'));
+});
 app.use('/admin', authMiddleware, express.static(path.join(__dirname, 'admin')));
 
 // ATTACHMENT TEST ENDPOINTS (SQLite)
@@ -394,6 +399,9 @@ app.use('/api/transactions', require('./api/transactions'));
 app.use('/api/courses', require('./api/courses')());
 app.use('/api/tests', require('./api/tests')());
 app.use('/api/fb', require('./api/fb_tracking')());
+const communicationTestApi = require('./api/communication-test');
+app.use('/api/communication-test', communicationTestApi.createPublicRouter());
+app.use('/admin/api/communication-test', authMiddleware, communicationTestApi.createAdminRouter());
 
 // Blog JSON API endpoint
 app.get('/api/posts', (req, res) => {
@@ -576,6 +584,9 @@ app.get('/talkshow', (req, res) => {
 });
 app.get('/tests', (req, res) => {
   res.sendFile(path.join(__dirname, 'public', 'tests.html'));
+});
+app.get('/type-giao-tiep', (req, res) => {
+  res.sendFile(path.join(__dirname, 'public', 'type-giao-tiep.html'));
 });
 
 // Khoa hoc detail routing

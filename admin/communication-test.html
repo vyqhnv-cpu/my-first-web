@@ -1,0 +1,956 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Quản trị Bài test Type Giao tiếp — The LifeSkill Hub</title>
+    <link rel="icon" href="/asset/favicon.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/admin/admin.css" />
+    <style>
+      .ct-main {
+        flex: 1;
+        padding: 2rem 2.25rem;
+        overflow-y: auto;
+      }
+      .ct-topbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 1rem;
+        flex-wrap: wrap;
+        margin-bottom: 1.75rem;
+      }
+      .ct-topbar h1 {
+        font-size: 1.55rem;
+        color: #fff;
+        margin-bottom: 0.3rem;
+      }
+      .ct-topbar p {
+        color: var(--text-muted);
+        font-size: 0.9rem;
+      }
+      .ct-export-group {
+        display: flex;
+        gap: 0.65rem;
+        flex-wrap: wrap;
+      }
+      .btn-adm {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.45rem;
+        padding: 0.6rem 1.05rem;
+        border-radius: 8px;
+        font-family: inherit;
+        font-size: 0.86rem;
+        font-weight: 600;
+        cursor: pointer;
+        border: 1px solid transparent;
+        text-decoration: none;
+        transition: all 0.18s ease;
+      }
+      .btn-adm-emerald {
+        background: var(--primary-color);
+        color: #fff;
+      }
+      .btn-adm-emerald:hover {
+        background: var(--primary-hover);
+      }
+      .btn-adm-outline {
+        background: var(--bg-tertiary);
+        border-color: var(--border-color);
+        color: var(--text-main);
+      }
+      .btn-adm-outline:hover {
+        border-color: var(--accent-blue);
+        color: #fff;
+      }
+      .btn-adm-blue {
+        background: rgba(59, 130, 246, 0.18);
+        border-color: rgba(59, 130, 246, 0.4);
+        color: #93c5fd;
+      }
+      .btn-adm-blue:hover {
+        background: #3b82f6;
+        color: #fff;
+      }
+      .btn-adm-danger {
+        background: rgba(239, 68, 68, 0.16);
+        border-color: rgba(239, 68, 68, 0.4);
+        color: #fca5a5;
+      }
+      .btn-adm-danger:hover {
+        background: #ef4444;
+        color: #fff;
+      }
+
+      /* Stats Overview */
+      .stats-kpi-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+        gap: 1rem;
+        margin-bottom: 1.25rem;
+      }
+      .kpi-card {
+        background: var(--bg-secondary);
+        border: 1px solid var(--border-color);
+        border-radius: 12px;
+        padding: 1.15rem 1.25rem;
+      }
+      .kpi-label {
+        font-size: 0.8rem;
+        color: var(--text-muted);
+        margin-bottom: 0.4rem;
+      }
+      .kpi-val {
+        font-size: 1.65rem;
+        font-weight: 700;
+        color: #fff;
+      }
+
+      .stats-panels-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 1rem;
+        margin-bottom: 1.75rem;
+      }
+      .stat-panel {
+        background: var(--bg-secondary);
+        border: 1px solid var(--border-color);
+        border-radius: 12px;
+        padding: 1.2rem;
+      }
+      .stat-panel h3 {
+        font-size: 0.92rem;
+        color: #fff;
+        margin-bottom: 0.9rem;
+      }
+      .dist-row {
+        margin-bottom: 0.65rem;
+      }
+      .dist-row:last-child {
+        margin-bottom: 0;
+      }
+      .dist-head {
+        display: flex;
+        justify-content: space-between;
+        font-size: 0.82rem;
+        color: var(--text-main);
+        margin-bottom: 0.25rem;
+      }
+      .dist-track {
+        height: 7px;
+        background: var(--bg-tertiary);
+        border-radius: 999px;
+        overflow: hidden;
+      }
+      .dist-fill {
+        height: 100%;
+        background: linear-gradient(90deg, #10b981, #3b82f6);
+        border-radius: 999px;
+      }
+      .daily-list {
+        max-height: 175px;
+        overflow-y: auto;
+        display: grid;
+        gap: 0.4rem;
+      }
+      .daily-item {
+        display: flex;
+        justify-content: space-between;
+        padding: 0.4rem 0.65rem;
+        background: var(--bg-tertiary);
+        border-radius: 6px;
+        font-size: 0.82rem;
+      }
+
+      /* Filters */
+      .filters-card {
+        background: var(--bg-secondary);
+        border: 1px solid var(--border-color);
+        border-radius: 12px;
+        padding: 1.15rem;
+        margin-bottom: 1.25rem;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
+        gap: 0.85rem;
+        align-items: end;
+      }
+      .flt-group label {
+        display: block;
+        font-size: 0.78rem;
+        color: var(--text-muted);
+        margin-bottom: 0.35rem;
+      }
+      .flt-input, .flt-select {
+        width: 100%;
+        padding: 0.58rem 0.75rem;
+        border-radius: 8px;
+        background: var(--bg-tertiary);
+        border: 1px solid var(--border-color);
+        color: var(--text-main);
+        font-family: inherit;
+        font-size: 0.86rem;
+      }
+      .flt-input:focus, .flt-select:focus {
+        outline: none;
+        border-color: var(--primary-color);
+      }
+
+      /* Table */
+      .ct-table-wrap {
+        background: var(--bg-secondary);
+        border: 1px solid var(--border-color);
+        border-radius: 12px;
+        overflow: hidden;
+      }
+      .ct-table-scroll {
+        overflow-x: auto;
+      }
+      .ct-table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 0.86rem;
+      }
+      .ct-table th, .ct-table td {
+        padding: 0.85rem 1rem;
+        text-align: left;
+        border-bottom: 1px solid var(--border-color);
+        vertical-align: middle;
+      }
+      .ct-table th {
+        background: rgba(255, 255, 255, 0.03);
+        color: var(--text-muted);
+        font-weight: 600;
+        font-size: 0.78rem;
+        text-transform: uppercase;
+        letter-spacing: 0.03em;
+      }
+      .ct-table tr:hover td {
+        background: rgba(255, 255, 255, 0.02);
+      }
+
+      .type-chip {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.3rem;
+        padding: 0.24rem 0.6rem;
+        border-radius: 999px;
+        font-size: 0.78rem;
+        font-weight: 600;
+        background: rgba(16, 185, 129, 0.15);
+        color: #6ee7b7;
+      }
+      .type-chip.chip-T { background: rgba(59, 130, 246, 0.16); color: #93c5fd; }
+      .type-chip.chip-Q { background: rgba(16, 185, 129, 0.16); color: #6ee7b7; }
+      .type-chip.chip-H { background: rgba(239, 68, 68, 0.16); color: #fca5a5; }
+      .type-chip.chip-G { background: rgba(245, 158, 11, 0.16); color: #fcd34d; }
+      .type-chip.chip-dual { background: rgba(168, 85, 247, 0.2); color: #d8b4fe; }
+
+      .consent-pill {
+        display: inline-block;
+        padding: 0.2rem 0.55rem;
+        border-radius: 6px;
+        font-size: 0.76rem;
+        font-weight: 600;
+        background: rgba(16, 185, 129, 0.15);
+        color: #6ee7b7;
+      }
+
+      .pagination-bar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0.9rem 1.1rem;
+        font-size: 0.85rem;
+        color: var(--text-muted);
+        flex-wrap: wrap;
+        gap: 0.75rem;
+      }
+
+      /* Detail Modal */
+      .ct-modal-backdrop {
+        display: none;
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.72);
+        z-index: 9999;
+        align-items: center;
+        justify-content: center;
+        padding: 1.25rem;
+      }
+      .ct-modal-backdrop.open {
+        display: flex;
+      }
+      .ct-modal-box {
+        background: var(--bg-secondary);
+        border: 1px solid var(--border-color);
+        border-radius: 14px;
+        max-width: 900px;
+        width: 100%;
+        max-height: 88vh;
+        display: flex;
+        flex-direction: column;
+        box-shadow: var(--shadow-lg);
+      }
+      .ct-modal-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1.15rem 1.4rem;
+        border-bottom: 1px solid var(--border-color);
+      }
+      .ct-modal-body {
+        padding: 1.35rem 1.4rem;
+        overflow-y: auto;
+      }
+      .ct-modal-footer {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1rem 1.4rem;
+        border-top: 1px solid var(--border-color);
+      }
+
+      .meta-summary-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+        gap: 0.75rem;
+        margin-bottom: 1.25rem;
+      }
+      .meta-item-box {
+        background: var(--bg-tertiary);
+        padding: 0.75rem 0.9rem;
+        border-radius: 8px;
+        font-size: 0.83rem;
+      }
+      .meta-item-box span {
+        display: block;
+        color: var(--text-muted);
+        font-size: 0.75rem;
+        margin-bottom: 0.2rem;
+      }
+
+      .ctx-detail-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(155px, 1fr));
+        gap: 0.65rem;
+        margin-bottom: 1.4rem;
+      }
+      .ctx-detail-card {
+        background: var(--bg-tertiary);
+        border: 1px solid var(--border-color);
+        padding: 0.75rem;
+        border-radius: 8px;
+        font-size: 0.82rem;
+      }
+
+      .q-answer-list {
+        display: grid;
+        gap: 0.75rem;
+      }
+      .q-answer-item {
+        background: var(--bg-tertiary);
+        border: 1px solid var(--border-color);
+        border-radius: 8px;
+        padding: 0.85rem 1rem;
+      }
+      .q-answer-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 0.5rem;
+        margin-bottom: 0.4rem;
+        font-size: 0.82rem;
+        color: var(--text-muted);
+      }
+      .q-answer-prompt {
+        font-size: 0.88rem;
+        color: #fff;
+        font-weight: 500;
+        margin-bottom: 0.45rem;
+        line-height: 1.5;
+      }
+      .q-answer-selected {
+        font-size: 0.86rem;
+        color: #d1fae5;
+        background: rgba(16, 185, 129, 0.08);
+        border-left: 3px solid var(--primary-color);
+        padding: 0.5rem 0.75rem;
+        border-radius: 0 6px 6px 0;
+        line-height: 1.5;
+      }
+
+      @media (max-width: 860px) {
+        .app-container {
+          flex-direction: column;
+        }
+        .sidebar {
+          width: 100%;
+          padding: 1.2rem;
+        }
+        .ct-main {
+          padding: 1.25rem 1rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="app-container">
+      <aside class="sidebar">
+        <div class="sidebar-brand">
+          <h2>The Lifeskill Hub</h2>
+          <span class="badge">ADMIN</span>
+        </div>
+        <nav class="sidebar-nav">
+          <a href="/admin/index.html" class="nav-item" style="text-decoration: none;">
+            <span class="icon">🏠</span> Bảng điều khiển chính
+          </a>
+
+          <div style="margin: 1.25rem 0 0.5rem 1rem; font-size: 0.75rem; text-transform: uppercase; color: #64748b; font-weight: bold; letter-spacing: 0.05em;">
+            Nghiên cứu &amp; Bài test
+          </div>
+          <a href="/admin/communication-test" class="nav-item active" style="text-decoration: none;">
+            <span class="icon">💬</span> Test Type Giao tiếp
+          </a>
+          <a href="/admin/interviews.html" class="nav-item" style="text-decoration: none;">
+            <span class="icon">🎙️</span> Phỏng vấn sâu
+          </a>
+          <a href="/admin/export-attachment" class="nav-item" style="text-decoration: none;">
+            <span class="icon">📥</span> Tải Data Gắn bó
+          </a>
+        </nav>
+        <div class="sidebar-footer">
+          <a href="/type-giao-tiep" target="_blank" class="btn-back-home" style="margin-bottom: 0.5rem; display: block;">
+            ↗ Mở trang Bài test
+          </a>
+          <a href="/" class="btn-back-home">← Về trang chủ</a>
+        </div>
+      </aside>
+
+      <main class="ct-main">
+        <header class="ct-topbar">
+          <div>
+            <h1>Quản trị Bài test “Type giao tiếp của bạn”</h1>
+            <p>Tra cứu, lọc, thống kê tổng quan, xem chi tiết 20 câu trả lời và xuất CSV chuẩn tiếng Việt.</p>
+          </div>
+          <div class="ct-export-group">
+            <button type="button" class="btn-adm btn-adm-outline" id="btn-export-filtered">
+              📥 Xuất CSV (Theo bộ lọc)
+            </button>
+            <a href="/admin/api/communication-test/export" class="btn-adm btn-adm-emerald">
+              📥 Xuất toàn bộ CSV
+            </a>
+          </div>
+        </header>
+
+        <!-- Thống kê tổng quan -->
+        <section class="stats-kpi-grid">
+          <div class="kpi-card">
+            <div class="kpi-label">Tổng số lượt đã lưu</div>
+            <div class="kpi-val" id="kpi-total">0</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Kết quả kép (Hòa điểm cao nhất)</div>
+            <div class="kpi-val" id="kpi-dual">0</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Hiện khung nhắc (Q cao nhất &amp; H+G ≥ 7)</div>
+            <div class="kpi-val" id="kpi-bias">0</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Đang hiển thị theo bộ lọc</div>
+            <div class="kpi-val" id="kpi-filtered">0</div>
+          </div>
+        </section>
+
+        <section class="stats-panels-grid">
+          <div class="stat-panel">
+            <h3>Phân bố Type chính</h3>
+            <div id="stat-types-body"><span style="color: var(--text-muted); font-size: 0.85rem;">Đang tải...</span></div>
+          </div>
+          <div class="stat-panel">
+            <h3>Phân bố theo Nhóm tuổi</h3>
+            <div id="stat-ages-body"><span style="color: var(--text-muted); font-size: 0.85rem;">Đang tải...</span></div>
+          </div>
+          <div class="stat-panel">
+            <h3>Số lượt theo ngày (gần nhất)</h3>
+            <div id="stat-days-body" class="daily-list"><span style="color: var(--text-muted); font-size: 0.85rem;">Đang tải...</span></div>
+          </div>
+        </section>
+
+        <!-- Bộ lọc & Tìm kiếm -->
+        <section class="filters-card">
+          <div class="flt-group">
+            <label for="flt-search">Tìm theo Tên</label>
+            <input type="text" id="flt-search" class="flt-input" placeholder="Nhập tên người làm..." />
+          </div>
+          <div class="flt-group">
+            <label for="flt-type">Type chính</label>
+            <select id="flt-type" class="flt-select">
+              <option value="">-- Tất cả --</option>
+              <option value="Q">Q — Quyết đoán</option>
+              <option value="T">T — Thụ động</option>
+              <option value="G">G — Thụ động–gián tiếp</option>
+              <option value="H">H — Hung hăng</option>
+              <option value="DUAL">Kết quả kép (Hòa)</option>
+            </select>
+          </div>
+          <div class="flt-group">
+            <label for="flt-from">Từ ngày</label>
+            <input type="date" id="flt-from" class="flt-input" />
+          </div>
+          <div class="flt-group">
+            <label for="flt-to">Đến ngày</label>
+            <input type="date" id="flt-to" class="flt-input" />
+          </div>
+          <div class="flt-group">
+            <label for="flt-info">Thông tin Tên</label>
+            <select id="flt-info" class="flt-select">
+              <option value="">-- Tất cả --</option>
+              <option value="yes">Có để lại tên</option>
+              <option value="no">Ẩn danh (không tên)</option>
+            </select>
+          </div>
+          <div class="flt-group">
+            <label for="flt-sort">Sắp xếp thời gian</label>
+            <select id="flt-sort" class="flt-select">
+              <option value="desc">Mới nhất trước</option>
+              <option value="asc">Cũ nhất trước</option>
+            </select>
+          </div>
+          <div class="flt-group" style="display: flex; gap: 0.5rem;">
+            <button type="button" class="btn-adm btn-adm-emerald" id="btn-apply-filter" style="flex: 1; justify-content: center;">
+              Lọc
+            </button>
+            <button type="button" class="btn-adm btn-adm-outline" id="btn-reset-filter">
+              Xóa lọc
+            </button>
+          </div>
+        </section>
+
+        <!-- Bảng danh sách -->
+        <section class="ct-table-wrap">
+          <div class="ct-table-scroll">
+            <table class="ct-table">
+              <thead>
+                <tr>
+                  <th>Thời gian</th>
+                  <th>Type chính</th>
+                  <th>Type phụ</th>
+                  <th>Điểm (T · Q · H · G)</th>
+                  <th>Tuổi / Nhóm</th>
+                  <th>Tên</th>
+                  <th>Đồng ý lưu</th>
+                  <th>Thao tác</th>
+                </tr>
+              </thead>
+              <tbody id="responses-tbody">
+                <tr>
+                  <td colspan="8" style="text-align: center; padding: 2rem; color: var(--text-muted);">
+                    Đang tải dữ liệu...
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="pagination-bar">
+            <div id="pagination-summary">Trang 1 / 1</div>
+            <div style="display: flex; gap: 0.5rem;">
+              <button type="button" class="btn-adm btn-adm-outline" id="btn-prev-page">← Trang trước</button>
+              <button type="button" class="btn-adm btn-adm-outline" id="btn-next-page">Trang sau →</button>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <!-- Modal Chi tiết bản ghi -->
+    <div class="ct-modal-backdrop" id="detail-modal">
+      <div class="ct-modal-box">
+        <div class="ct-modal-header">
+          <h2 style="font-size: 1.15rem; color: #fff;">Chi tiết lượt làm bài test</h2>
+          <button type="button" class="btn-adm btn-adm-outline" id="btn-close-detail">Đóng ✕</button>
+        </div>
+        <div class="ct-modal-body" id="detail-modal-body">
+          Đang tải...
+        </div>
+        <div class="ct-modal-footer">
+          <button type="button" class="btn-adm btn-adm-danger" id="btn-delete-in-modal">
+            🗑️ Xóa vĩnh viễn bản ghi này
+          </button>
+          <button type="button" class="btn-adm btn-adm-outline" id="btn-close-detail-bottom">
+            Đóng
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      (function () {
+        const TYPE_LABELS = {
+          T: '🕊️ Thụ động (T)',
+          Q: '⚖️ Quyết đoán (Q)',
+          H: '🔥 Hung hăng (H)',
+          G: '🌫️ Gián tiếp (G)'
+        };
+
+        let currentPage = 1;
+        let totalPages = 1;
+        let activeDetailId = null;
+
+        function escapeHtml(val) {
+          if (val === null || val === undefined) return '';
+          return String(val)
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;')
+            .replace(/'/g, '&#39;');
+        }
+
+        function formatTypeBadge(code, isDual) {
+          if (!code) return '<span style="color:var(--text-muted)">—</span>';
+          if (isDual || code.includes('+')) {
+            const parts = code.split('+').map((c) => TYPE_LABELS[c] || c).join(' + ');
+            return `<span class="type-chip chip-dual">Kép: ${escapeHtml(parts)}</span>`;
+          }
+          const cls = ['T', 'Q', 'H', 'G'].includes(code) ? `chip-${code}` : '';
+          return `<span class="type-chip ${cls}">${escapeHtml(TYPE_LABELS[code] || code)}</span>`;
+        }
+
+        function getFilterQueryString(includePagination) {
+          const params = new URLSearchParams();
+          const search = document.getElementById('flt-search').value.trim();
+          const primaryType = document.getElementById('flt-type').value;
+          const dateFrom = document.getElementById('flt-from').value;
+          const dateTo = document.getElementById('flt-to').value;
+          const hasInfo = document.getElementById('flt-info').value;
+          const sort = document.getElementById('flt-sort').value;
+
+          if (search) params.set('search', search);
+          if (primaryType) params.set('primary_type', primaryType);
+          if (dateFrom) params.set('date_from', dateFrom);
+          if (dateTo) params.set('date_to', dateTo);
+          if (hasInfo) params.set('has_info', hasInfo);
+          if (sort) params.set('sort', sort);
+
+          if (includePagination) {
+            params.set('page', String(currentPage));
+            params.set('limit', '20');
+          }
+          return params.toString();
+        }
+
+        async function loadStats() {
+          try {
+            const resp = await fetch('/admin/api/communication-test/stats');
+            if (!resp.ok) throw new Error('Stats error');
+            const data = await resp.json();
+
+            document.getElementById('kpi-total').textContent = String(data.total || 0);
+            document.getElementById('kpi-dual').textContent = String(data.dual_count || 0);
+            document.getElementById('kpi-bias').textContent = String(data.bias_notice_count || 0);
+
+            const total = data.total || 0;
+
+            // Phân bố type chính
+            const typesEl = document.getElementById('stat-types-body');
+            if (!data.by_primary_type || data.by_primary_type.length === 0) {
+              typesEl.innerHTML = '<span style="color:var(--text-muted);font-size:0.84rem;">Chưa có dữ liệu.</span>';
+            } else {
+              typesEl.innerHTML = data.by_primary_type
+                .map((item) => {
+                  const pct = total > 0 ? Math.round((item.count / total) * 100) : 0;
+                  const label = TYPE_LABELS[item.primary_type] || `Kép (${item.primary_type})`;
+                  return `
+                    <div class="dist-row">
+                      <div class="dist-head">
+                        <span>${escapeHtml(label)}</span>
+                        <span>${item.count} (${pct}%)</span>
+                      </div>
+                      <div class="dist-track"><div class="dist-fill" style="width:${pct}%"></div></div>
+                    </div>
+                  `;
+                })
+                .join('');
+            }
+
+            // Phân bố nhóm tuổi
+            const agesEl = document.getElementById('stat-ages-body');
+            if (!data.by_age_group || data.by_age_group.length === 0) {
+              agesEl.innerHTML = '<span style="color:var(--text-muted);font-size:0.84rem;">Chưa có dữ liệu.</span>';
+            } else {
+              agesEl.innerHTML = data.by_age_group
+                .map((item) => {
+                  const pct = total > 0 ? Math.round((item.count / total) * 100) : 0;
+                  return `
+                    <div class="dist-row">
+                      <div class="dist-head">
+                        <span>${escapeHtml(item.age_group)}</span>
+                        <span>${item.count} (${pct}%)</span>
+                      </div>
+                      <div class="dist-track"><div class="dist-fill" style="width:${pct}%"></div></div>
+                    </div>
+                  `;
+                })
+                .join('');
+            }
+
+            // Lượt theo ngày
+            const daysEl = document.getElementById('stat-days-body');
+            if (!data.by_day || data.by_day.length === 0) {
+              daysEl.innerHTML = '<span style="color:var(--text-muted);font-size:0.84rem;">Chưa có dữ liệu.</span>';
+            } else {
+              daysEl.innerHTML = data.by_day
+                .slice()
+                .reverse()
+                .map(
+                  (d) => `
+                  <div class="daily-item">
+                    <span>${escapeHtml(d.day)}</span>
+                    <strong>${d.count} lượt</strong>
+                  </div>
+                `
+                )
+                .join('');
+            }
+          } catch (err) {
+            console.error(err);
+          }
+        }
+
+        async function loadResponses() {
+          const tbody = document.getElementById('responses-tbody');
+          try {
+            const qs = getFilterQueryString(true);
+            const resp = await fetch(`/admin/api/communication-test/responses?${qs}`);
+            if (!resp.ok) throw new Error('List error');
+            const data = await resp.json();
+
+            totalPages = data.total_pages || 1;
+            document.getElementById('kpi-filtered').textContent = String(data.total || 0);
+            document.getElementById('pagination-summary').textContent =
+              `Hiển thị ${(data.items || []).length} / ${data.total || 0} bản ghi — Trang ${data.page} / ${totalPages}`;
+
+            document.getElementById('btn-prev-page').disabled = data.page <= 1;
+            document.getElementById('btn-next-page').disabled = data.page >= totalPages;
+
+            if (!data.items || data.items.length === 0) {
+              tbody.innerHTML =
+                '<tr><td colspan="8" style="text-align:center;padding:2rem;color:var(--text-muted);">Không có bản ghi nào khớp điều kiện.</td></tr>';
+              return;
+            }
+
+            tbody.innerHTML = data.items
+              .map((row) => {
+                const timeStr = new Date(row.created_at).toLocaleString('vi-VN');
+                const ageStr =
+                  row.age !== null && row.age !== undefined
+                    ? `${escapeHtml(row.age)} tuổi (${escapeHtml(row.age_group || '')})`
+                    : '<span style="color:var(--text-muted)">—</span>';
+                const nameStr = row.nickname
+                  ? `<strong>${escapeHtml(row.nickname)}</strong>`
+                  : '<span style="color:var(--text-muted)">Ẩn danh</span>';
+
+                return `
+                  <tr>
+                    <td>${escapeHtml(timeStr)}</td>
+                    <td>${formatTypeBadge(row.primary_type, row.is_dual_result === 1)}</td>
+                    <td>${row.secondary_type ? formatTypeBadge(row.secondary_type, false) : '<span style="color:var(--text-muted)">—</span>'}</td>
+                    <td><strong>${row.score_t}</strong> · <strong>${row.score_q}</strong> · <strong>${row.score_h}</strong> · <strong>${row.score_g}</strong></td>
+                    <td>${ageStr}</td>
+                    <td>${nameStr}</td>
+                    <td><span class="consent-pill">Đã đồng ý</span></td>
+                    <td style="white-space: nowrap;">
+                      <button type="button" class="btn-adm btn-adm-blue" style="padding:0.38rem 0.7rem;font-size:0.8rem;" data-view-id="${escapeHtml(row.id)}">
+                        Chi tiết
+                      </button>
+                      <button type="button" class="btn-adm btn-adm-danger" style="padding:0.38rem 0.7rem;font-size:0.8rem;" data-del-id="${escapeHtml(row.id)}">
+                        Xóa
+                      </button>
+                    </td>
+                  </tr>
+                `;
+              })
+              .join('');
+
+            tbody.querySelectorAll('[data-view-id]').forEach((btn) => {
+              btn.addEventListener('click', () => openDetailModal(btn.getAttribute('data-view-id')));
+            });
+            tbody.querySelectorAll('[data-del-id]').forEach((btn) => {
+              btn.addEventListener('click', () => confirmAndDelete(btn.getAttribute('data-del-id')));
+            });
+          } catch (err) {
+            tbody.innerHTML =
+              '<tr><td colspan="8" style="text-align:center;padding:2rem;color:#fca5a5;">Lỗi tải danh sách bản ghi.</td></tr>';
+          }
+        }
+
+        async function openDetailModal(id) {
+          activeDetailId = id;
+          const modal = document.getElementById('detail-modal');
+          const bodyEl = document.getElementById('detail-modal-body');
+          bodyEl.innerHTML = '<p style="color:var(--text-muted)">Đang tải chi tiết bản ghi...</p>';
+          modal.classList.add('open');
+
+          try {
+            const resp = await fetch(`/admin/api/communication-test/responses/${encodeURIComponent(id)}`);
+            if (!resp.ok) throw new Error('Not found');
+            const data = await resp.json();
+            const r = data.record;
+
+            const ctxHtml = (data.context_scores || [])
+              .map((c) => {
+                const sc = c.scores || { T: 0, Q: 0, H: 0, G: 0 };
+                return `
+                  <div class="ctx-detail-card">
+                    <div style="font-weight:700;color:#fff;margin-bottom:0.35rem;">${escapeHtml(c.context_label)}</div>
+                    <div style="color:var(--text-muted);">
+                      T: <b style="color:#93c5fd">${sc.T}</b> ·
+                      Q: <b style="color:#6ee7b7">${sc.Q}</b> ·
+                      H: <b style="color:#fca5a5">${sc.H}</b> ·
+                      G: <b style="color:#fcd34d">${sc.G}</b>
+                    </div>
+                  </div>
+                `;
+              })
+              .join('');
+
+            const questionsHtml = (data.questions || [])
+              .map(
+                (q) => `
+                  <div class="q-answer-item">
+                    <div class="q-answer-top">
+                      <span><strong>Câu ${q.question_number}</strong> · ${escapeHtml(q.context_label)}</span>
+                      ${formatTypeBadge(q.type_code, false)}
+                    </div>
+                    <div class="q-answer-prompt">${escapeHtml(q.prompt)}</div>
+                    <div class="q-answer-selected">
+                      <strong>Đã chọn (${escapeHtml(q.option_letter)}):</strong> ${escapeHtml(q.option_text)}
+                    </div>
+                  </div>
+                `
+              )
+              .join('');
+
+            bodyEl.innerHTML = `
+              <div class="meta-summary-grid">
+                <div class="meta-item-box"><span>Mã bản ghi (ID)</span><strong style="word-break:break-all;">${escapeHtml(r.id)}</strong></div>
+                <div class="meta-item-box"><span>Thời điểm làm</span><strong>${escapeHtml(new Date(r.created_at).toLocaleString('vi-VN'))}</strong></div>
+                <div class="meta-item-box"><span>Thời gian hoàn thành</span><strong>${r.duration_seconds} giây (~${Math.max(1, Math.round(r.duration_seconds / 60))} phút)</strong></div>
+                <div class="meta-item-box"><span>Phiên bản đề</span><strong>v${escapeHtml(r.test_version)}</strong></div>
+                <div class="meta-item-box"><span>Tên người làm</span><strong>${r.nickname ? escapeHtml(r.nickname) : 'Ẩn danh'}</strong></div>
+                <div class="meta-item-box"><span>Tuổi / Nhóm tuổi</span><strong>${r.age ? `${r.age} tuổi (${escapeHtml(r.age_group || '')})` : 'Không cung cấp'}</strong></div>
+                <div class="meta-item-box"><span>Type chính / Phụ</span><strong>${escapeHtml(r.primary_type)}${r.secondary_type ? ' (phụ: ' + escapeHtml(r.secondary_type) + ')' : ''}</strong></div>
+                <div class="meta-item-box"><span>Điểm 4 Type (T·Q·H·G)</span><strong>${r.score_t} · ${r.score_q} · ${r.score_h} · ${r.score_g}</strong></div>
+                <div class="meta-item-box"><span>Khung nhắc H+G ≥ 7</span><strong>${r.show_bias_notice === 1 ? 'Có hiển thị' : 'Không'}</strong></div>
+                <div class="meta-item-box"><span>Thời điểm đồng ý lưu</span><strong>${escapeHtml(new Date(r.consented_at).toLocaleString('vi-VN'))}</strong></div>
+              </div>
+
+              <h3 style="font-size:0.98rem;color:#fff;margin-bottom:0.65rem;">Điểm theo 5 bối cảnh</h3>
+              <div class="ctx-detail-grid">${ctxHtml}</div>
+
+              <h3 style="font-size:0.98rem;color:#fff;margin-bottom:0.65rem;">Chi tiết 20 câu trả lời</h3>
+              <div class="q-answer-list">${questionsHtml}</div>
+            `;
+          } catch (err) {
+            bodyEl.innerHTML = '<p style="color:#fca5a5">Không thể tải chi tiết bản ghi.</p>';
+          }
+        }
+
+        function closeDetailModal() {
+          document.getElementById('detail-modal').classList.remove('open');
+          activeDetailId = null;
+        }
+
+        async function confirmAndDelete(id) {
+          if (!id) return;
+          const ok = window.confirm(
+            'XÁC NHẬN XÓA: Bạn có chắc chắn muốn xóa vĩnh viễn bản ghi này khỏi cơ sở dữ liệu không? Thao tác này không thể hoàn tác.'
+          );
+          if (!ok) return;
+
+          try {
+            const resp = await fetch(`/admin/api/communication-test/responses/${encodeURIComponent(id)}`, {
+              method: 'DELETE'
+            });
+            const out = await resp.json();
+            if (!resp.ok || !out.success) {
+              alert(out.error || 'Xóa không thành công.');
+              return;
+            }
+            if (activeDetailId === id) {
+              closeDetailModal();
+            }
+            await Promise.all([loadStats(), loadResponses()]);
+          } catch (err) {
+            alert('Lỗi kết nối khi xóa bản ghi.');
+          }
+        }
+
+        // Events
+        document.getElementById('btn-apply-filter').addEventListener('click', function () {
+          currentPage = 1;
+          loadResponses();
+        });
+
+        document.getElementById('flt-search').addEventListener('keydown', function (e) {
+          if (e.key === 'Enter') {
+            currentPage = 1;
+            loadResponses();
+          }
+        });
+
+        document.getElementById('btn-reset-filter').addEventListener('click', function () {
+          document.getElementById('flt-search').value = '';
+          document.getElementById('flt-type').value = '';
+          document.getElementById('flt-from').value = '';
+          document.getElementById('flt-to').value = '';
+          document.getElementById('flt-info').value = '';
+          document.getElementById('flt-sort').value = 'desc';
+          currentPage = 1;
+          loadResponses();
+        });
+
+        document.getElementById('btn-prev-page').addEventListener('click', function () {
+          if (currentPage > 1) {
+            currentPage -= 1;
+            loadResponses();
+          }
+        });
+
+        document.getElementById('btn-next-page').addEventListener('click', function () {
+          if (currentPage < totalPages) {
+            currentPage += 1;
+            loadResponses();
+          }
+        });
+
+        document.getElementById('btn-export-filtered').addEventListener('click', function () {
+          const qs = getFilterQueryString(false);
+          window.location.href = `/admin/api/communication-test/export${qs ? '?' + qs : ''}`;
+        });
+
+        document.getElementById('btn-close-detail').addEventListener('click', closeDetailModal);
+        document.getElementById('btn-close-detail-bottom').addEventListener('click', closeDetailModal);
+        document.getElementById('detail-modal').addEventListener('click', function (e) {
+          if (e.target === this) closeDetailModal();
+        });
+        document.getElementById('btn-delete-in-modal').addEventListener('click', function () {
+          if (activeDetailId) confirmAndDelete(activeDetailId);
+        });
+
+        // Initial load
+        loadStats();
+        loadResponses();
+      })();
+    </script>
+  </body>
+</html>

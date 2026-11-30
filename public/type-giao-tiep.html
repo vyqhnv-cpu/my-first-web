@@ -1,0 +1,1691 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-557D4SJB');</script>
+    <!-- End Google Tag Manager -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bài test “Type giao tiếp của bạn” — The LifeSkill Hub</title>
+    <meta
+      name="description"
+      content="20 tình huống đời thường giúp bạn nhận diện type giao tiếp chính, điểm mù, hồ sơ phản ứng theo 5 bối cảnh và module nên ưu tiên rèn luyện."
+    />
+    <link rel="canonical" href="https://thelifeskillhub.com/type-giao-tiep" />
+
+    <!-- Open Graph / Social -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="The LifeSkill Hub" />
+    <meta property="og:title" content="Bài test “Type giao tiếp của bạn” — The LifeSkill Hub" />
+    <meta
+      property="og:description"
+      content="Có một tin nhắn chỉ vỏn vẹn ba chữ: “Ừ, không sao.” Cùng nhìn lại cách bạn thường phản ứng qua 20 tình huống đời thường."
+    />
+    <meta property="og:url" content="https://thelifeskillhub.com/type-giao-tiep" />
+    <meta property="og:image" content="https://thelifeskillhub.com/asset/vn_talkshow_communication.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="icon" href="/asset/favicon.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Newsreader:ital,wght@0,400;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/asset/fb-tracking.js"></script>
+
+    <style>
+      .comm-page-wrap {
+        padding: 6.5rem 0 4rem;
+        min-height: calc(100vh - 200px);
+        background: radial-gradient(circle at top right, #f5f0ff 0%, #fcfbff 45%, #eff6ff 100%);
+      }
+      .comm-card {
+        max-width: 780px;
+        margin: 0 auto;
+        background: var(--color-white);
+        border-radius: var(--radius-lg);
+        box-shadow: var(--shadow-card);
+        border: 1px solid rgba(110, 60, 188, 0.08);
+        padding: 2.25rem;
+      }
+      .comm-step {
+        display: none;
+      }
+      .comm-step.active {
+        display: block;
+        animation: commFadeIn 0.28s ease;
+      }
+      @keyframes commFadeIn {
+        from { opacity: 0; transform: translateY(8px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+
+      .module-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+        padding: 0.38rem 0.9rem;
+        border-radius: 999px;
+        background: var(--color-primary-light);
+        color: var(--color-primary);
+        font-size: 0.82rem;
+        font-weight: 700;
+        margin-bottom: 1rem;
+      }
+      .intro-title {
+        font-size: clamp(1.65rem, 4vw, 2.25rem);
+        color: var(--color-dark);
+        margin-bottom: 1.25rem;
+      }
+      .story-box {
+        background: linear-gradient(135deg, #faf7ff 0%, #fdf2f8 100%);
+        border-left: 4px solid var(--color-primary);
+        padding: 1.35rem 1.5rem;
+        border-radius: 0 var(--radius-md) var(--radius-md) 0;
+        margin-bottom: 1.5rem;
+      }
+      .story-box p {
+        color: var(--color-neutral);
+        font-size: 1.02rem;
+        line-height: 1.75;
+        margin-bottom: 0.85rem;
+      }
+      .story-box p:last-child {
+        margin-bottom: 0;
+        font-weight: 500;
+        color: var(--color-dark);
+      }
+      .highlights-list {
+        list-style: none;
+        display: grid;
+        gap: 0.75rem;
+        margin: 1.5rem 0 2rem;
+      }
+      .highlights-list li {
+        background: #f8fafc;
+        border: 1px solid #e2e8f0;
+        padding: 0.85rem 1rem;
+        border-radius: var(--radius-sm);
+        color: var(--color-dark);
+        font-size: 0.96rem;
+        font-weight: 500;
+      }
+
+      .draft-banner {
+        display: none;
+        background: #eff6ff;
+        border: 1px solid #bfdbfe;
+        border-radius: var(--radius-md);
+        padding: 1rem 1.25rem;
+        margin-bottom: 1.5rem;
+      }
+      .draft-banner p {
+        color: #1e3a8a;
+        font-size: 0.93rem;
+        margin-bottom: 0.75rem;
+        font-weight: 500;
+      }
+      .draft-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+      }
+
+      /* Instruction list */
+      .instruction-cards {
+        display: grid;
+        gap: 0.9rem;
+        margin: 1.5rem 0 2rem;
+      }
+      .instruction-item {
+        display: flex;
+        gap: 0.85rem;
+        align-items: flex-start;
+        background: #faf9ff;
+        border: 1px solid var(--color-primary-light);
+        padding: 1rem 1.15rem;
+        border-radius: var(--radius-md);
+        color: var(--color-dark);
+        font-size: 0.98rem;
+        line-height: 1.65;
+      }
+      .instruction-num {
+        width: 28px;
+        height: 28px;
+        border-radius: 50%;
+        background: var(--color-primary);
+        color: #fff;
+        font-weight: 700;
+        font-size: 0.85rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        margin-top: 2px;
+      }
+
+      /* Progress & Question */
+      .quiz-top-meta {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 0.65rem;
+        gap: 0.5rem;
+        flex-wrap: wrap;
+      }
+      .quiz-counter {
+        font-weight: 700;
+        font-size: 0.92rem;
+        color: var(--color-primary);
+      }
+      .context-badge {
+        background: #f1f5f9;
+        color: #334155;
+        padding: 0.28rem 0.75rem;
+        border-radius: 999px;
+        font-size: 0.82rem;
+        font-weight: 600;
+      }
+      .progress-track {
+        width: 100%;
+        height: 8px;
+        background: #ede9fe;
+        border-radius: 999px;
+        overflow: hidden;
+        margin-bottom: 1.6rem;
+      }
+      .progress-fill {
+        height: 100%;
+        width: 0%;
+        background: linear-gradient(90deg, var(--color-primary), var(--color-secondary));
+        transition: width 0.3s ease;
+      }
+      .question-prompt {
+        font-size: 1.12rem;
+        font-weight: 600;
+        color: var(--color-dark);
+        line-height: 1.68;
+        margin-bottom: 1.4rem;
+      }
+      .options-stack {
+        display: grid;
+        gap: 0.85rem;
+      }
+      .option-card {
+        display: flex;
+        align-items: flex-start;
+        gap: 0.9rem;
+        padding: 1rem 1.15rem;
+        border: 2px solid #e2e8f0;
+        border-radius: var(--radius-md);
+        background: #fff;
+        cursor: pointer;
+        transition: all 0.2s ease;
+        text-align: left;
+        width: 100%;
+      }
+      .option-card:hover {
+        border-color: #c4b5fd;
+        background: #fcfaff;
+      }
+      .option-card.selected {
+        border-color: var(--color-primary);
+        background: #f6f2ff;
+        box-shadow: 0 4px 14px rgba(110, 60, 188, 0.12);
+      }
+      .option-letter {
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+        border: 2px solid #cbd5e1;
+        color: var(--color-neutral);
+        font-weight: 700;
+        font-size: 0.9rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        margin-top: 1px;
+        transition: all 0.2s ease;
+      }
+      .option-card.selected .option-letter {
+        background: var(--color-primary);
+        border-color: var(--color-primary);
+        color: #fff;
+      }
+      .option-text {
+        color: var(--color-dark);
+        font-size: 0.97rem;
+        line-height: 1.62;
+      }
+
+      /* Navigation buttons */
+      .step-nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 1rem;
+        margin-top: 2rem;
+      }
+      .btn-secondary-outline {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0.82rem 1.4rem;
+        border-radius: var(--radius-sm);
+        border: 1.5px solid #cbd5e1;
+        background: #fff;
+        color: var(--color-neutral);
+        font-family: var(--font-display);
+        font-weight: 600;
+        font-size: 0.95rem;
+        cursor: pointer;
+        transition: all 0.2s ease;
+      }
+      .btn-secondary-outline:hover {
+        border-color: var(--color-primary);
+        color: var(--color-primary);
+        background: var(--color-primary-light);
+      }
+
+      .inline-error {
+        display: none;
+        margin-top: 0.85rem;
+        padding: 0.75rem 1rem;
+        border-radius: var(--radius-sm);
+        background: #fef2f2;
+        border: 1px solid #fecaca;
+        color: #b91c1c;
+        font-size: 0.9rem;
+        font-weight: 500;
+      }
+
+      /* Optional info & consent */
+      .field-block {
+        margin-bottom: 1.25rem;
+      }
+      .field-block label {
+        display: block;
+        font-weight: 600;
+        color: var(--color-dark);
+        margin-bottom: 0.45rem;
+        font-size: 0.95rem;
+      }
+      .field-hint {
+        font-size: 0.84rem;
+        color: var(--color-muted);
+        margin-top: 0.35rem;
+      }
+      .comm-input {
+        width: 100%;
+        padding: 0.82rem 1rem;
+        border: 1.5px solid #cbd5e1;
+        border-radius: var(--radius-sm);
+        font-family: inherit;
+        font-size: 1rem;
+        color: var(--color-dark);
+        transition: border-color 0.2s;
+      }
+      .comm-input:focus {
+        outline: none;
+        border-color: var(--color-primary);
+        box-shadow: 0 0 0 3px var(--color-primary-light);
+      }
+      .comm-input.is-invalid {
+        border-color: #ef4444;
+        background: #fffafa;
+      }
+
+      .privacy-box {
+        background: #f8fafc;
+        border: 1px solid #e2e8f0;
+        border-radius: var(--radius-md);
+        padding: 1.2rem;
+        margin-top: 1.5rem;
+      }
+      .privacy-notice-text {
+        font-size: 0.91rem;
+        color: var(--color-neutral);
+        line-height: 1.65;
+        margin-bottom: 1rem;
+      }
+      .privacy-link-btn {
+        background: none;
+        border: none;
+        padding: 0;
+        color: var(--color-primary);
+        font-weight: 600;
+        text-decoration: underline;
+        cursor: pointer;
+        font-family: inherit;
+        font-size: inherit;
+      }
+      .consent-check-label {
+        display: flex;
+        align-items: flex-start;
+        gap: 0.75rem;
+        cursor: pointer;
+        padding: 0.85rem;
+        background: #fff;
+        border: 1.5px solid #cbd5e1;
+        border-radius: var(--radius-sm);
+        transition: border-color 0.2s;
+      }
+      .consent-check-label:hover {
+        border-color: var(--color-primary);
+      }
+      .consent-check-label input[type="checkbox"] {
+        width: 20px;
+        height: 20px;
+        margin-top: 2px;
+        accent-color: var(--color-primary);
+        flex-shrink: 0;
+        cursor: pointer;
+      }
+      .consent-check-text {
+        font-size: 0.94rem;
+        color: var(--color-dark);
+        font-weight: 500;
+        line-height: 1.55;
+      }
+      .consent-subnote {
+        font-size: 0.83rem;
+        color: var(--color-muted);
+        margin-top: 0.65rem;
+      }
+
+      /* Honeypot hidden field */
+      .hp-wrap {
+        position: absolute;
+        left: -9999px;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+      }
+
+      /* Result View */
+      .result-hero-badge {
+        text-align: center;
+        margin-bottom: 1.5rem;
+      }
+      .result-main-title {
+        font-size: clamp(1.6rem, 4vw, 2.2rem);
+        text-align: center;
+        margin: 0.5rem 0 0.75rem;
+        background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      .secondary-banner {
+        background: #f5f3ff;
+        border: 1px solid #ddd6fe;
+        color: #4c1d95;
+        padding: 0.85rem 1.2rem;
+        border-radius: var(--radius-md);
+        text-align: center;
+        font-weight: 600;
+        font-size: 0.98rem;
+        margin: 0.75rem auto 1.5rem;
+      }
+      .bias-notice-box {
+        background: #fffbeb;
+        border-left: 4px solid #f59e0b;
+        border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+        padding: 1rem 1.25rem;
+        margin: 1.25rem 0 1.75rem;
+        color: #92400e;
+        font-size: 0.95rem;
+        line-height: 1.6;
+      }
+
+      .section-block-title {
+        font-size: 1.15rem;
+        color: var(--color-dark);
+        margin-bottom: 1rem;
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+      }
+      .scores-grid {
+        background: #f8fafc;
+        border: 1px solid #e2e8f0;
+        border-radius: var(--radius-md);
+        padding: 1.25rem;
+        margin-bottom: 2rem;
+      }
+      .score-row {
+        margin-bottom: 0.95rem;
+      }
+      .score-row:last-child {
+        margin-bottom: 0;
+      }
+      .score-row-header {
+        display: flex;
+        justify-content: space-between;
+        font-size: 0.93rem;
+        font-weight: 600;
+        color: var(--color-dark);
+        margin-bottom: 0.35rem;
+      }
+      .score-bar-bg {
+        height: 10px;
+        background: #e2e8f0;
+        border-radius: 999px;
+        overflow: hidden;
+      }
+      .score-bar-val {
+        height: 100%;
+        border-radius: 999px;
+        background: linear-gradient(90deg, var(--color-primary), var(--color-secondary));
+        transition: width 0.5s ease;
+      }
+
+      /* 6-part Type Detail Card */
+      .type-detail-card {
+        border: 1.5px solid #e9d5ff;
+        border-radius: var(--radius-lg);
+        padding: 1.65rem;
+        background: #fff;
+        margin-bottom: 1.75rem;
+        box-shadow: 0 8px 24px rgba(110, 60, 188, 0.05);
+      }
+      .type-detail-heading {
+        font-size: 1.4rem;
+        color: var(--color-dark);
+        margin-bottom: 0.65rem;
+      }
+      .type-lead-desc {
+        font-size: 1.05rem;
+        color: var(--color-dark);
+        font-weight: 500;
+        padding-bottom: 1.1rem;
+        margin-bottom: 1.1rem;
+        border-bottom: 1px solid #f1f5f9;
+      }
+      .six-parts-grid {
+        display: grid;
+        gap: 1rem;
+      }
+      .part-item {
+        padding: 0.95rem 1.1rem;
+        border-radius: var(--radius-sm);
+        background: #f8fafc;
+        border: 1px solid #eef2f6;
+      }
+      .part-label {
+        font-weight: 700;
+        color: var(--color-dark);
+        font-size: 0.94rem;
+        margin-bottom: 0.35rem;
+      }
+      .part-content {
+        color: var(--color-neutral);
+        font-size: 0.95rem;
+        line-height: 1.65;
+      }
+      .part-item.message-highlight {
+        background: linear-gradient(135deg, #faf5ff 0%, #fdf2f8 100%);
+        border-color: #e9d5ff;
+      }
+
+      /* Context profile */
+      .context-profile-box {
+        background: #f8fafc;
+        border: 1px solid #e2e8f0;
+        border-radius: var(--radius-md);
+        padding: 1.35rem;
+        margin-bottom: 2rem;
+      }
+      .deviation-callout {
+        background: #eff6ff;
+        border: 1px solid #bfdbfe;
+        color: #1e3a8a;
+        padding: 0.95rem 1.1rem;
+        border-radius: var(--radius-sm);
+        margin-bottom: 1.15rem;
+        font-size: 0.94rem;
+        line-height: 1.6;
+      }
+      .context-cards-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+        gap: 0.85rem;
+      }
+      .ctx-mini-card {
+        background: #fff;
+        border: 1px solid #e2e8f0;
+        border-radius: var(--radius-sm);
+        padding: 0.9rem 1rem;
+      }
+      .ctx-mini-title {
+        font-weight: 700;
+        color: var(--color-dark);
+        font-size: 0.93rem;
+        margin-bottom: 0.45rem;
+      }
+      .ctx-mini-pills {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.35rem;
+        font-size: 0.8rem;
+      }
+      .ctx-pill {
+        padding: 0.18rem 0.5rem;
+        border-radius: 6px;
+        background: #f1f5f9;
+        color: #334155;
+        font-weight: 600;
+      }
+      .ctx-pill.active-q {
+        background: #dcfce7;
+        color: #166534;
+      }
+      .ctx-pill.active-other {
+        background: #fef3c7;
+        color: #92400e;
+      }
+
+      /* Module 2 CTA + 1:1 Consultation Form */
+      .module2-cta-wrap {
+        text-align: center;
+        margin: 2rem 0 1.75rem;
+      }
+      .btn-module2-cta {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 1rem 1.8rem;
+        font-size: 1.02rem;
+        border-radius: var(--radius-md);
+        width: 100%;
+        max-width: 520px;
+        text-align: center;
+      }
+
+      .consult-1on1-box {
+        margin-top: 2rem;
+        padding: 1.75rem;
+        border-radius: var(--radius-lg);
+        background: linear-gradient(135deg, rgba(110, 60, 188, 0.06) 0%, rgba(236, 72, 153, 0.06) 100%);
+        border: 1px solid rgba(110, 60, 188, 0.16);
+      }
+      .consult-form-card {
+        background: #fff;
+        padding: 1.5rem;
+        border-radius: var(--radius-md);
+        margin-top: 1.25rem;
+        box-shadow: var(--shadow-soft);
+      }
+      .disclaimer-note {
+        margin-top: 2rem;
+        padding-top: 1.25rem;
+        border-top: 1px solid #e2e8f0;
+        text-align: center;
+        font-size: 0.88rem;
+        color: var(--color-muted);
+        line-height: 1.65;
+      }
+
+      /* Privacy Modal */
+      .comm-modal-backdrop {
+        display: none;
+        position: fixed;
+        inset: 0;
+        background: rgba(15, 23, 42, 0.55);
+        z-index: 9999;
+        align-items: center;
+        justify-content: center;
+        padding: 1rem;
+      }
+      .comm-modal-backdrop.open {
+        display: flex;
+      }
+      .comm-modal-dialog {
+        background: #fff;
+        max-width: 560px;
+        width: 100%;
+        border-radius: var(--radius-md);
+        padding: 1.6rem;
+        max-height: 85vh;
+        overflow-y: auto;
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+      }
+
+      @media (max-width: 640px) {
+        .comm-page-wrap {
+          padding: 5.2rem 0 2.5rem;
+        }
+        .comm-card {
+          padding: 1.35rem 1.1rem;
+          border-radius: var(--radius-md);
+        }
+        .question-prompt {
+          font-size: 1.03rem;
+        }
+        .option-card {
+          padding: 0.9rem 0.95rem;
+          gap: 0.7rem;
+        }
+        .step-nav {
+          flex-direction: column-reverse;
+          align-items: stretch;
+        }
+        .step-nav button {
+          width: 100%;
+        }
+        .type-detail-card {
+          padding: 1.25rem 1rem;
+        }
+        .consult-1on1-box {
+          padding: 1.25rem 1rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-557D4SJB"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+    <!-- HEADER -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="/" class="nav-logo" aria-label="The LifeSkill Hub — Trang chủ">
+          <span class="brand-text">The LifeSkill <span class="brand-accent">Hub</span></span>
+        </a>
+
+        <nav class="nav" id="site-nav" aria-label="Chính">
+          <a href="/">Trang chủ</a>
+          <a href="/courses.html">Khóa học</a>
+          <a href="/talkshow.html">Talkshow</a>
+          <a href="/tests.html" class="active">Bài test</a>
+          <a href="/blog.html">Blog</a>
+        </nav>
+
+        <div class="header-tools">
+          <a href="/#dang-ky" class="btn-primary-purple">Bắt đầu ngay</a>
+          <button
+            type="button"
+            class="nav-toggle"
+            id="nav-toggle"
+            aria-expanded="false"
+            aria-controls="site-nav"
+          >
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="comm-page-wrap">
+      <div class="container">
+        <div class="comm-card">
+          <!-- Loading state -->
+          <div id="step-loading" class="comm-step active" style="text-align: center; padding: 2.5rem 0;">
+            <p style="font-weight: 500; color: var(--color-muted);">Đang tải nội dung bài test...</p>
+          </div>
+
+          <!-- STEP 1: Trang giới thiệu -->
+          <section id="step-intro" class="comm-step" aria-labelledby="intro-heading">
+            <span class="module-pill" id="ui-subtitle"></span>
+            <h1 class="intro-title" id="intro-heading"></h1>
+
+            <div id="draft-resume-banner" class="draft-banner">
+              <p id="draft-resume-text"></p>
+              <div class="draft-actions">
+                <button type="button" class="btn-primary-purple" style="padding: 0.6rem 1.2rem; font-size: 0.9rem;" id="btn-resume-draft">
+                  Tiếp tục bài đang làm
+                </button>
+                <button type="button" class="btn-secondary-outline" style="padding: 0.6rem 1.1rem; font-size: 0.9rem;" id="btn-discard-draft">
+                  Làm mới từ đầu
+                </button>
+              </div>
+            </div>
+
+            <div class="story-box" id="ui-story-box"></div>
+            <ul class="highlights-list" id="ui-highlights"></ul>
+
+            <div style="text-align: right;">
+              <button type="button" class="btn-primary-purple" id="btn-to-instructions" style="width: 100%;">
+                Tiếp tục xem hướng dẫn →
+              </button>
+            </div>
+          </section>
+
+          <!-- STEP 2: Hướng dẫn trả lời -->
+          <section id="step-instructions" class="comm-step" aria-labelledby="instructions-heading">
+            <span class="module-pill">Trước khi bắt đầu</span>
+            <h2 id="instructions-heading" style="font-size: 1.55rem; margin-bottom: 0.5rem;">
+              Hướng dẫn trả lời
+            </h2>
+            <div class="instruction-cards" id="ui-instructions-list"></div>
+
+            <div class="step-nav">
+              <button type="button" class="btn-secondary-outline" id="btn-back-to-intro">
+                ← Quay lại giới thiệu
+              </button>
+              <button type="button" class="btn-primary-purple" id="btn-start-quiz">
+                Bắt đầu câu 1 →
+              </button>
+            </div>
+          </section>
+
+          <!-- STEP 3: 20 Câu hỏi -->
+          <section id="step-quiz" class="comm-step" aria-live="polite">
+            <div class="quiz-top-meta">
+              <span class="quiz-counter" id="ui-q-counter">Câu 1 / 20</span>
+            </div>
+            <div class="progress-track" role="progressbar" aria-valuemin="1" aria-valuemax="20" id="ui-progress-bar-wrap">
+              <div class="progress-fill" id="ui-progress-fill"></div>
+            </div>
+
+            <div class="question-prompt" id="ui-q-prompt"></div>
+            <div class="options-stack" id="ui-q-options"></div>
+
+            <div id="quiz-error" class="inline-error">
+              Bạn hãy chọn một cách phản ứng gần với mình nhất trước khi sang câu tiếp theo nhé.
+            </div>
+
+            <div class="step-nav">
+              <button type="button" class="btn-secondary-outline" id="btn-prev-question">
+                ← Câu trước
+              </button>
+              <button type="button" class="btn-primary-purple" id="btn-next-question">
+                Câu tiếp theo →
+              </button>
+            </div>
+          </section>
+
+          <!-- STEP 4: Thông tin tùy chọn & Đồng ý lưu dữ liệu -->
+          <section id="step-consent" class="comm-step" aria-labelledby="consent-heading">
+            <span class="module-pill">Hoàn tất 20/20 câu</span>
+            <h2 id="consent-heading" style="font-size: 1.5rem; margin-bottom: 0.5rem;">
+              Thông tin tùy chọn &amp; Quyền riêng tư
+            </h2>
+            <p style="font-size: 0.95rem; margin-bottom: 1.5rem;">
+              Bạn có thể để trống phần thông tin dưới đây nếu muốn làm bài hoàn toàn ẩn danh.
+            </p>
+
+            <div class="field-block">
+              <label for="opt-nickname">Tên của bạn (không bắt buộc)</label>
+              <input
+                type="text"
+                id="opt-nickname"
+                class="comm-input"
+                maxlength="100"
+                autocomplete="nickname"
+                placeholder="Ví dụ: Minh Anh"
+              />
+            </div>
+
+            <div class="field-block">
+              <label for="opt-age">Tuổi của bạn (nhập số, từ 18 tuổi trở lên — không bắt buộc)</label>
+              <input
+                type="number"
+                id="opt-age"
+                class="comm-input"
+                min="18"
+                max="100"
+                step="1"
+                inputmode="numeric"
+                placeholder="Ví dụ: 22"
+              />
+              <div class="field-hint">
+                Bài test dành cho người từ 18 tuổi trở lên. Nếu dưới 18 tuổi, hệ thống sẽ không cho phép nhập.
+              </div>
+              <div id="age-validation-error" class="inline-error">
+                Hệ thống chỉ cho phép nhập từ 18 tuổi trở lên. Vui lòng kiểm tra lại số tuổi.
+              </div>
+            </div>
+
+            <!-- Honeypot chống bot -->
+            <div class="hp-wrap" aria-hidden="true">
+              <label for="hp-website-url">Website</label>
+              <input type="text" id="hp-website-url" name="website_url" tabindex="-1" autocomplete="off" />
+            </div>
+
+            <div class="privacy-box">
+              <p class="privacy-notice-text">
+                🔒 <strong>Thông báo quyền riêng tư:</strong> Dữ liệu bài làm (câu trả lời, điểm số và tên/tuổi nếu bạn cung cấp) được lưu trữ để cải thiện nội dung và phục vụ nghiên cứu nội bộ tại The LifeSkill Hub, không chia sẻ cho bên thứ ba. Bạn có thể làm test và xem kết quả đầy đủ mà không cần để lại thông tin cá nhân.
+                <button type="button" class="privacy-link-btn" id="btn-open-privacy">
+                  Xem thông tin quyền riêng tư
+                </button>
+              </p>
+
+              <label class="consent-check-label" for="consent-checkbox">
+                <input type="checkbox" id="consent-checkbox" />
+                <span class="consent-check-text">
+                  Tôi xác nhận từ 18 tuổi trở lên và đồng ý để The LifeSkill Hub lưu lại kết quả lượt làm bài này.
+                </span>
+              </label>
+              <p class="consent-subnote">
+                * Nếu không tick đồng ý, bạn <strong>vẫn xem được toàn bộ kết quả</strong> ngay sau đây và hệ thống sẽ không lưu bản ghi của bạn.
+              </p>
+            </div>
+
+            <div id="submit-error" class="inline-error"></div>
+
+            <div class="step-nav">
+              <button type="button" class="btn-secondary-outline" id="btn-back-to-q20">
+                ← Quay lại câu 20
+              </button>
+              <button type="button" class="btn-primary-purple" id="btn-submit-test">
+                Xem kết quả bài test →
+              </button>
+            </div>
+          </section>
+
+          <!-- STEP 5: Trang kết quả -->
+          <section id="step-result" class="comm-step" aria-labelledby="result-heading">
+            <div class="result-hero-badge">
+              <span class="module-pill" id="res-mode-badge">KẾT QUẢ CỦA BẠN</span>
+              <h2 class="result-main-title" id="result-heading"></h2>
+              <div id="res-secondary-banner" class="secondary-banner" style="display: none;"></div>
+            </div>
+
+            <!-- Khung nhắc thiên kiến (nếu Q cao nhất và H + G >= 7) -->
+            <div id="res-bias-box" class="bias-notice-box" style="display: none;"></div>
+
+            <!-- Điểm 4 type -->
+            <div class="scores-grid">
+              <h3 class="section-block-title">📊 Điểm 4 xu hướng phản ứng (trên 20 tình huống)</h3>
+              <div id="res-score-bars"></div>
+            </div>
+
+            <!-- Thẻ kết quả chi tiết 6 phần (1 thẻ hoặc 2+ thẻ nếu kết quả kép) -->
+            <div id="res-cards-container"></div>
+
+            <!-- Hồ sơ theo 5 bối cảnh -->
+            <div class="context-profile-box">
+              <h3 class="section-block-title" id="res-context-heading">🧭 Hồ sơ theo bối cảnh</h3>
+              <div id="res-deviation-callout" class="deviation-callout"></div>
+              <div id="res-contexts-grid" class="context-cards-grid"></div>
+            </div>
+
+            <!-- Nút CTA Module 2 -->
+            <div class="module2-cta-wrap">
+              <a href="#tu-van-1-1" class="btn-primary-purple btn-module2-cta" id="res-cta-btn"></a>
+            </div>
+
+            <!-- Khối Tư vấn kiểu giao tiếp chuyên sâu 1:1 -->
+            <div class="consult-1on1-box" id="tu-van-1-1">
+              <h3 style="font-size: 1.3rem; color: var(--color-dark); margin-bottom: 0.45rem; text-align: center;">
+                Tư vấn kiểu giao tiếp chuyên sâu 1:1
+              </h3>
+              <p style="text-align: center; font-size: 0.95rem; max-width: 600px; margin: 0 auto;">
+                Muốn bóc tách vì sao bạn thường phản ứng như vậy trong từng mối quan hệ cụ thể và xây dựng lộ trình rèn luyện phù hợp riêng với bạn? Đăng ký buổi giải mã 1:1 cùng The LifeSkill Hub.
+              </p>
+
+              <div class="consult-form-card">
+                <form id="consult1on1Form">
+                  <div class="field-block">
+                    <label for="lead-fullname">Họ và tên *</label>
+                    <input type="text" id="lead-fullname" class="comm-input" placeholder="Ví dụ: Nguyễn Minh Anh" required minlength="2" />
+                  </div>
+                  <div style="display: grid; grid-template-columns: 1fr 2fr; gap: 0.85rem;">
+                    <div class="field-block">
+                      <label for="lead-age">Tuổi *</label>
+                      <input type="number" id="lead-age" class="comm-input" placeholder="22" required min="18" max="99" />
+                    </div>
+                    <div class="field-block">
+                      <label for="lead-phone">Số điện thoại (Zalo) *</label>
+                      <input type="tel" id="lead-phone" class="comm-input" placeholder="0901234567" required pattern="^0[0-9]{9}$" title="Số điện thoại bắt đầu bằng số 0 và gồm 10 chữ số" />
+                    </div>
+                  </div>
+                  <div class="field-block">
+                    <label for="lead-aspect">Tình huống giao tiếp bạn muốn tháo gỡ nhất *</label>
+                    <input
+                      type="text"
+                      id="lead-aspect"
+                      class="comm-input"
+                      value="Giải mã kiểu giao tiếp chuyên sâu 1:1 (Module 2)"
+                      required
+                      minlength="5"
+                    />
+                  </div>
+                  <button type="submit" id="btn-submit-lead" class="btn-primary-purple" style="width: 100%;">
+                    Đăng ký tư vấn 1:1 ngay
+                  </button>
+                  <p id="lead-form-msg" style="margin-top: 0.85rem; text-align: center; font-size: 0.92rem; font-weight: 600;"></p>
+                </form>
+              </div>
+            </div>
+
+            <!-- Dòng lưu ý nguyên văn -->
+            <p class="disclaimer-note" id="res-disclaimer"></p>
+
+            <div style="text-align: center; margin-top: 1.5rem;">
+              <button type="button" class="btn-secondary-outline" id="btn-retake-test">
+                Làm lại bài test từ đầu
+              </button>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <!-- Modal Thông tin Quyền riêng tư -->
+    <div class="comm-modal-backdrop" id="privacy-modal" role="dialog" aria-modal="true" aria-labelledby="privacy-modal-title">
+      <div class="comm-modal-dialog">
+        <h3 id="privacy-modal-title" style="font-size: 1.2rem; margin-bottom: 0.85rem;">
+          Thông tin Bảo vệ Dữ liệu &amp; Quyền riêng tư
+        </h3>
+        <div style="font-size: 0.92rem; color: var(--color-neutral); line-height: 1.7; display: grid; gap: 0.7rem;">
+          <p><strong>1. Mục đích thu thập:</strong> Kết quả bài test được sử dụng để thống kê phân bố xu hướng giao tiếp, cải thiện chất lượng nội dung học tập và phục vụ nghiên cứu nội bộ của The LifeSkill Hub.</p>
+          <p><strong>2. Phạm vi dữ liệu:</strong> Chỉ gồm 20 lựa chọn câu hỏi, điểm số tính toán, thời gian hoàn thành, và thông tin tùy chọn (Tên, Tuổi từ 18 trở lên) khi bạn chủ động tick đồng ý. Hệ thống không lưu địa chỉ IP thô của bạn.</p>
+          <p><strong>3. Tự nguyện &amp; Quyền kiểm soát:</strong> Việc lưu dữ liệu hoàn toàn dựa trên sự đồng ý chủ động. Nếu không tick đồng ý, không có bản ghi nào được ghi vào cơ sở dữ liệu. Bạn có quyền yêu cầu tra cứu hoặc xóa dữ liệu đã lưu bất kỳ lúc nào qua kênh liên hệ của The LifeSkill Hub.</p>
+          <p style="color: var(--color-muted); font-style: italic;">(Trang Chính sách quyền riêng tư đầy đủ của toàn website đang được cập nhật nội dung chi tiết).</p>
+        </div>
+        <div style="text-align: right; margin-top: 1.25rem;">
+          <button type="button" class="btn-primary-purple" id="btn-close-privacy" style="padding: 0.65rem 1.4rem;">
+            Đã hiểu
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer-v2">
+      <div class="container footer-grid-v2">
+        <div class="footer-brand-v2">
+          <span class="footer-brand-name-v2">The LifeSkill <span class="brand-accent">Hub</span></span>
+          <p class="footer-tagline-v2">
+            Nền tảng học tập và khai vấn cá nhân hóa, định vị bản thân và tháo gỡ điểm kẹt tư duy hàng đầu cho giới trẻ Việt Nam.
+          </p>
+        </div>
+        <div class="footer-links-v2">
+          <h3>Chương trình</h3>
+          <ul>
+            <li><a href="/#khoa-hoc">Chương trình 1:1</a></li>
+            <li><a href="/talkshow.html">Sự kiện Talkshow</a></li>
+            <li><a href="/courses.html">Khóa học hiện có</a></li>
+            <li><a href="/blog.html">Blog tri thức</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-v2">
+          <h3>Khám phá</h3>
+          <ul>
+            <li><a href="/tests.html">Bài test bản thân</a></li>
+            <li><a href="/#dang-ky">Liên hệ tư vấn</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="container footer-divider-v2"></div>
+      <div class="container footer-bottom-v2">
+        <p>&copy; 2026 The LifeSkill Hub. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        const DRAFT_KEY = 'tlsh_comm_test_draft_v1';
+        const LAST_RESULT_KEY = 'tlsh_comm_test_last_result_v1';
+        const LETTERS = ['A', 'B', 'C', 'D'];
+
+        let testConfig = null;
+        let currentIndex = 0;
+        let answers = {}; // { q1: "q1_1", ... }
+        let startedAtMs = 0;
+        let submissionToken = '';
+        let lastRenderedResult = null;
+
+        // Mobile nav toggle
+        const navToggle = document.getElementById('nav-toggle');
+        const siteNav = document.getElementById('site-nav');
+        if (navToggle && siteNav) {
+          navToggle.addEventListener('click', function () {
+            const open = siteNav.classList.toggle('is-open');
+            navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+          });
+        }
+
+        function generateToken() {
+          if (window.crypto && typeof window.crypto.randomUUID === 'function') {
+            return window.crypto.randomUUID();
+          }
+          return 'ct_' + Date.now().toString(36) + '_' + Math.random().toString(36).slice(2, 12);
+        }
+
+        function showStep(stepId) {
+          document.querySelectorAll('.comm-step').forEach((el) => el.classList.remove('active'));
+          const target = document.getElementById(stepId);
+          if (target) target.classList.add('active');
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function saveDraft(activeStep) {
+          if (!testConfig) return;
+          try {
+            const payload = {
+              test_version: testConfig.test_version,
+              step: activeStep,
+              currentIndex,
+              answers,
+              startedAtMs: startedAtMs || Date.now(),
+              submissionToken: submissionToken || generateToken(),
+              nickname: document.getElementById('opt-nickname').value || '',
+              age: document.getElementById('opt-age').value || ''
+            };
+            localStorage.setItem(DRAFT_KEY, JSON.stringify(payload));
+          } catch (e) {}
+        }
+
+        function loadDraft() {
+          try {
+            const raw = localStorage.getItem(DRAFT_KEY);
+            if (!raw) return null;
+            const parsed = JSON.parse(raw);
+            if (!parsed || parsed.test_version !== testConfig.test_version) return null;
+            return parsed;
+          } catch (e) {
+            return null;
+          }
+        }
+
+        function clearDraft() {
+          try {
+            localStorage.removeItem(DRAFT_KEY);
+          } catch (e) {}
+        }
+
+        function renderStaticIntroAndInstructions() {
+          document.getElementById('ui-subtitle').textContent = testConfig.subtitle;
+          document.getElementById('intro-heading').textContent = testConfig.title;
+
+          const storyBox = document.getElementById('ui-story-box');
+          storyBox.innerHTML = '';
+          (testConfig.intro.story_paragraphs || []).forEach((pText) => {
+            const p = document.createElement('p');
+            p.textContent = pText;
+            storyBox.appendChild(p);
+          });
+
+          const hlList = document.getElementById('ui-highlights');
+          hlList.innerHTML = '';
+          (testConfig.intro.highlights || []).forEach((item) => {
+            const li = document.createElement('li');
+            li.textContent = item;
+            hlList.appendChild(li);
+          });
+
+          const insList = document.getElementById('ui-instructions-list');
+          insList.innerHTML = '';
+          (testConfig.instructions || []).forEach((line, idx) => {
+            const row = document.createElement('div');
+            row.className = 'instruction-item';
+            const num = document.createElement('span');
+            num.className = 'instruction-num';
+            num.textContent = String(idx + 1);
+            const txt = document.createElement('span');
+            txt.textContent = line;
+            row.appendChild(num);
+            row.appendChild(txt);
+            insList.appendChild(row);
+          });
+        }
+
+        function renderQuestion(index) {
+          const total = testConfig.questions.length;
+          currentIndex = Math.max(0, Math.min(index, total - 1));
+          const q = testConfig.questions[currentIndex];
+
+          document.getElementById('ui-q-counter').textContent = `Câu ${q.number} / ${total}`;
+          document.getElementById('ui-progress-bar-wrap').setAttribute('aria-valuenow', String(q.number));
+          document.getElementById('ui-progress-fill').style.width = `${(q.number / total) * 100}%`;
+          document.getElementById('ui-q-prompt').textContent = q.prompt;
+
+          const optsWrap = document.getElementById('ui-q-options');
+          optsWrap.innerHTML = '';
+          const selectedOptId = answers[q.id] || null;
+
+          q.options.forEach((opt, i) => {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'option-card' + (selectedOptId === opt.id ? ' selected' : '');
+            btn.setAttribute('aria-pressed', selectedOptId === opt.id ? 'true' : 'false');
+
+            const badge = document.createElement('span');
+            badge.className = 'option-letter';
+            badge.textContent = LETTERS[i] || String(i + 1);
+
+            const label = document.createElement('span');
+            label.className = 'option-text';
+            label.textContent = opt.text;
+
+            btn.appendChild(badge);
+            btn.appendChild(label);
+
+            btn.addEventListener('click', function () {
+              answers[q.id] = opt.id;
+              document.getElementById('quiz-error').style.display = 'none';
+              optsWrap.querySelectorAll('.option-card').forEach((el) => {
+                el.classList.remove('selected');
+                el.setAttribute('aria-pressed', 'false');
+              });
+              btn.classList.add('selected');
+              btn.setAttribute('aria-pressed', 'true');
+              saveDraft('quiz');
+            });
+
+            optsWrap.appendChild(btn);
+          });
+
+          document.getElementById('quiz-error').style.display = 'none';
+          document.getElementById('btn-prev-question').textContent =
+            currentIndex === 0 ? '← Xem lại hướng dẫn' : '← Câu trước';
+          document.getElementById('btn-next-question').textContent =
+            currentIndex === total - 1 ? 'Tiếp tục hoàn tất →' : 'Câu tiếp theo →';
+
+          saveDraft('quiz');
+        }
+
+        // Kiểm tra tuổi >= 18 ở phía client (chặn nhập ký tự âm/thập phân và chặn gửi nếu < 18)
+        const ageInput = document.getElementById('opt-age');
+        const ageErrorEl = document.getElementById('age-validation-error');
+
+        ageInput.addEventListener('keydown', function (e) {
+          if (['-', '+', 'e', 'E', '.', ','].includes(e.key)) {
+            e.preventDefault();
+          }
+        });
+
+        function validateAgeField(showMessage) {
+          const raw = ageInput.value.trim();
+          if (raw === '') {
+            ageInput.classList.remove('is-invalid');
+            ageErrorEl.style.display = 'none';
+            return true;
+          }
+          const num = Number(raw);
+          if (!Number.isInteger(num) || num < 18 || num > 100) {
+            if (showMessage) {
+              ageInput.classList.add('is-invalid');
+              ageErrorEl.textContent =
+                num < 18
+                  ? 'Hệ thống chỉ nhận thông tin người từ 18 tuổi trở lên (không nhận dưới 18 tuổi).'
+                  : 'Vui lòng nhập số tuổi hợp lệ (18–100).';
+              ageErrorEl.style.display = 'block';
+            }
+            return false;
+          }
+          ageInput.classList.remove('is-invalid');
+          ageErrorEl.style.display = 'none';
+          return true;
+        }
+
+        ageInput.addEventListener('blur', function () {
+          validateAgeField(true);
+          saveDraft('consent');
+        });
+        ageInput.addEventListener('input', function () {
+          const raw = ageInput.value.trim();
+          if (raw === '' || (Number(raw) >= 18 && Number(raw) <= 100)) {
+            ageInput.classList.remove('is-invalid');
+            ageErrorEl.style.display = 'none';
+          }
+          saveDraft('consent');
+        });
+        document.getElementById('opt-nickname').addEventListener('input', function () {
+          saveDraft('consent');
+        });
+
+        function buildSixPartsCard(card, isDual, index) {
+          const wrapper = document.createElement('article');
+          wrapper.className = 'type-detail-card';
+
+          const h3 = document.createElement('h3');
+          h3.className = 'type-detail-heading';
+          h3.textContent = isDual ? `${index + 1}. ${card.display_title}` : card.display_title;
+          wrapper.appendChild(h3);
+
+          const lead = document.createElement('p');
+          lead.className = 'type-lead-desc';
+          lead.textContent = card.description;
+          wrapper.appendChild(lead);
+
+          const grid = document.createElement('div');
+          grid.className = 'six-parts-grid';
+
+          const parts = [
+            { label: '✅ Điểm mạnh', text: card.strengths, cls: '' },
+            { label: '⚠️ Điểm mù', text: card.blind_spots, cls: '' },
+            { label: '💭 Suy nghĩ thường đứng sau', text: card.underlying_thoughts, cls: '' },
+            { label: '🎯 Nên ưu tiên', text: card.recommended_modules, cls: '' },
+            { label: '💬 Lời nhắn', text: card.message, cls: 'message-highlight' }
+          ];
+
+          parts.forEach((pt) => {
+            const box = document.createElement('div');
+            box.className = 'part-item' + (pt.cls ? ' ' + pt.cls : '');
+            const lb = document.createElement('div');
+            lb.className = 'part-label';
+            lb.textContent = pt.label;
+            const ct = document.createElement('div');
+            ct.className = 'part-content';
+            ct.textContent = pt.text;
+            box.appendChild(lb);
+            box.appendChild(ct);
+            grid.appendChild(box);
+          });
+
+          wrapper.appendChild(grid);
+          return wrapper;
+        }
+
+        function renderResultView(res, userNickname, userAge) {
+          lastRenderedResult = res;
+
+          const badgeEl = document.getElementById('res-mode-badge');
+          const headingEl = document.getElementById('result-heading');
+          const secBanner = document.getElementById('res-secondary-banner');
+
+          if (res.is_dual_result) {
+            badgeEl.textContent = 'KẾT QUẢ KÉP (HÒA ĐIỂM CAO NHẤT)';
+            headingEl.textContent = res.result_cards.map((c) => c.display_title).join('  &  ');
+            secBanner.style.display = 'none';
+          } else {
+            badgeEl.textContent = 'TYPE GIAO TIẾP CHÍNH CỦA BẠN';
+            headingEl.textContent = res.result_cards[0].display_title;
+            if (res.secondary_text) {
+              secBanner.textContent = res.secondary_text;
+              secBanner.style.display = 'block';
+            } else {
+              secBanner.style.display = 'none';
+            }
+          }
+
+          // Khung nhắc thiên kiến
+          const biasBox = document.getElementById('res-bias-box');
+          if (res.show_bias_notice && res.bias_notice_text) {
+            biasBox.textContent = '💡 ' + res.bias_notice_text;
+            biasBox.style.display = 'block';
+          } else {
+            biasBox.style.display = 'none';
+          }
+
+          // Điểm 4 type
+          const barsWrap = document.getElementById('res-score-bars');
+          barsWrap.innerHTML = '';
+          const order = ['Q', 'T', 'G', 'H'];
+          order.forEach((code) => {
+            const meta = res.types_meta[code];
+            const val = res.scores[code] || 0;
+            const pct = Math.round((val / res.total_score) * 100);
+
+            const row = document.createElement('div');
+            row.className = 'score-row';
+
+            const head = document.createElement('div');
+            head.className = 'score-row-header';
+            const left = document.createElement('span');
+            left.textContent = `${meta.emoji} ${meta.persona_name} (${meta.short_name})`;
+            const right = document.createElement('span');
+            right.textContent = `${val} / ${res.total_score} câu`;
+            head.appendChild(left);
+            head.appendChild(right);
+
+            const track = document.createElement('div');
+            track.className = 'score-bar-bg';
+            const fill = document.createElement('div');
+            fill.className = 'score-bar-val';
+            fill.style.width = `${pct}%`;
+            track.appendChild(fill);
+
+            row.appendChild(head);
+            row.appendChild(track);
+            barsWrap.appendChild(row);
+          });
+
+          // 6 phần của từng type chính (1 hoặc nhiều thẻ khi kết quả kép)
+          const cardsContainer = document.getElementById('res-cards-container');
+          cardsContainer.innerHTML = '';
+          res.result_cards.forEach((card, idx) => {
+            cardsContainer.appendChild(buildSixPartsCard(card, res.is_dual_result, idx));
+          });
+
+          // Hồ sơ theo 5 bối cảnh
+          const ctxProfile = res.context_profile;
+          document.getElementById('res-context-heading').textContent =
+            '🧭 ' + (ctxProfile.heading || 'Bối cảnh bạn dễ lệch khỏi sự rõ ràng nhất');
+
+          const devCallout = document.getElementById('res-deviation-callout');
+          if (!ctxProfile.least_clear_contexts || ctxProfile.least_clear_contexts.length === 0) {
+            devCallout.textContent =
+              'Bạn giữ được sự rõ ràng và tôn trọng đồng đều ở cả 5 bối cảnh (4/4 tình huống mỗi bối cảnh).';
+          } else {
+            const names = ctxProfile.least_clear_contexts
+              .map((c) => {
+                const tendency =
+                  c.dominant_non_q_labels && c.dominant_non_q_labels.length > 0
+                    ? ` — thường nghiêng sang ${c.dominant_non_q_labels.join(', ')}`
+                    : '';
+                return `${c.context_label} (${c.deviation_count}/${c.total_questions} tình huống${tendency})`;
+              })
+              .join('; ');
+            devCallout.textContent = `Bối cảnh bạn dễ lệch khỏi sự rõ ràng nhất: ${names}.`;
+          }
+
+          const ctxGrid = document.getElementById('res-contexts-grid');
+          ctxGrid.innerHTML = '';
+          (ctxProfile.contexts || []).forEach((ctx) => {
+            const card = document.createElement('div');
+            card.className = 'ctx-mini-card';
+
+            const title = document.createElement('div');
+            title.className = 'ctx-mini-title';
+            title.textContent = ctx.context_label;
+
+            const pills = document.createElement('div');
+            pills.className = 'ctx-mini-pills';
+
+            ['Q', 'T', 'G', 'H'].forEach((code) => {
+              const cnt = ctx.scores[code] || 0;
+              if (cnt === 0) return;
+              const pill = document.createElement('span');
+              pill.className = 'ctx-pill ' + (code === 'Q' ? 'active-q' : 'active-other');
+              pill.textContent = `${res.types_meta[code].short_name}: ${cnt}/4`;
+              pills.appendChild(pill);
+            });
+
+            card.appendChild(title);
+            card.appendChild(pills);
+            ctxGrid.appendChild(card);
+          });
+
+          // CTA & Lưu ý chung
+          const ctaBtn = document.getElementById('res-cta-btn');
+          ctaBtn.textContent = res.result_common.cta_text;
+          ctaBtn.setAttribute('href', res.result_common.cta_target || '#tu-van-1-1');
+
+          document.getElementById('res-disclaimer').textContent = res.result_common.disclaimer;
+
+          // Điền sẵn tên & tuổi vào form tư vấn 1:1 nếu người dùng đã nhập
+          if (userNickname && !document.getElementById('lead-fullname').value) {
+            document.getElementById('lead-fullname').value = userNickname;
+          }
+          if (userAge && !document.getElementById('lead-age').value) {
+            document.getElementById('lead-age').value = userAge;
+          }
+
+          if (window.history && window.history.replaceState) {
+            window.history.replaceState(null, '', '#ket-qua');
+          }
+          showStep('step-result');
+        }
+
+        // Event bindings
+        document.getElementById('btn-to-instructions').addEventListener('click', function () {
+          saveDraft('instructions');
+          showStep('step-instructions');
+        });
+
+        document.getElementById('btn-back-to-intro').addEventListener('click', function () {
+          if (window.history && window.history.replaceState) {
+            window.history.replaceState(null, '', window.location.pathname);
+          }
+          showStep('step-intro');
+        });
+
+        document.getElementById('btn-start-quiz').addEventListener('click', function () {
+          if (!startedAtMs) startedAtMs = Date.now();
+          if (!submissionToken) submissionToken = generateToken();
+          renderQuestion(0);
+          showStep('step-quiz');
+        });
+
+        document.getElementById('btn-prev-question').addEventListener('click', function () {
+          if (currentIndex === 0) {
+            showStep('step-instructions');
+          } else {
+            renderQuestion(currentIndex - 1);
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          }
+        });
+
+        document.getElementById('btn-next-question').addEventListener('click', function () {
+          const q = testConfig.questions[currentIndex];
+          if (!answers[q.id]) {
+            document.getElementById('quiz-error').style.display = 'block';
+            return;
+          }
+          if (currentIndex < testConfig.questions.length - 1) {
+            renderQuestion(currentIndex + 1);
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          } else {
+            saveDraft('consent');
+            showStep('step-consent');
+          }
+        });
+
+        document.getElementById('btn-back-to-q20').addEventListener('click', function () {
+          renderQuestion(testConfig.questions.length - 1);
+          showStep('step-quiz');
+        });
+
+        // Privacy Modal
+        const privacyModal = document.getElementById('privacy-modal');
+        document.getElementById('btn-open-privacy').addEventListener('click', function () {
+          privacyModal.classList.add('open');
+        });
+        document.getElementById('btn-close-privacy').addEventListener('click', function () {
+          privacyModal.classList.remove('open');
+        });
+        privacyModal.addEventListener('click', function (e) {
+          if (e.target === privacyModal) privacyModal.classList.remove('open');
+        });
+
+        // Submit Test
+        document.getElementById('btn-submit-test').addEventListener('click', async function () {
+          const submitErr = document.getElementById('submit-error');
+          submitErr.style.display = 'none';
+
+          if (!validateAgeField(true)) {
+            ageInput.focus();
+            return;
+          }
+
+          const btn = this;
+          const nicknameVal = document.getElementById('opt-nickname').value.trim();
+          const ageValRaw = ageInput.value.trim();
+          const consentChecked = document.getElementById('consent-checkbox').checked;
+          const hpVal = document.getElementById('hp-website-url').value;
+
+          const durationSeconds = startedAtMs
+            ? Math.max(1, Math.round((Date.now() - startedAtMs) / 1000))
+            : 0;
+
+          if (!submissionToken) submissionToken = generateToken();
+
+          btn.disabled = true;
+          btn.textContent = 'Đang tính kết quả...';
+
+          try {
+            const response = await fetch('/api/communication-test/submit', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({
+                submission_token: submissionToken,
+                answers,
+                duration_seconds: durationSeconds,
+                nickname: nicknameVal || null,
+                age: ageValRaw !== '' ? Number(ageValRaw) : null,
+                consent_given: consentChecked,
+                website_url: hpVal
+              })
+            });
+
+            const data = await response.json();
+            if (!response.ok || !data.success) {
+              throw new Error(data.error || 'Không thể xử lý bài làm. Vui lòng thử lại.');
+            }
+
+            clearDraft();
+            try {
+              sessionStorage.setItem(
+                LAST_RESULT_KEY,
+                JSON.stringify({
+                  result: data.result,
+                  nickname: nicknameVal,
+                  age: ageValRaw
+                })
+              );
+            } catch (e) {}
+
+            renderResultView(data.result, nicknameVal, ageValRaw);
+          } catch (err) {
+            submitErr.textContent = err.message || 'Lỗi kết nối máy chủ. Vui lòng thử lại.';
+            submitErr.style.display = 'block';
+          } finally {
+            btn.disabled = false;
+            btn.textContent = 'Xem kết quả bài test →';
+          }
+        });
+
+        // Retake Test
+        document.getElementById('btn-retake-test').addEventListener('click', function () {
+          clearDraft();
+          try {
+            sessionStorage.removeItem(LAST_RESULT_KEY);
+          } catch (e) {}
+          answers = {};
+          currentIndex = 0;
+          startedAtMs = 0;
+          submissionToken = generateToken();
+          document.getElementById('opt-nickname').value = '';
+          document.getElementById('opt-age').value = '';
+          document.getElementById('consent-checkbox').checked = false;
+          document.getElementById('draft-resume-banner').style.display = 'none';
+          if (window.history && window.history.replaceState) {
+            window.history.replaceState(null, '', window.location.pathname);
+          }
+          showStep('step-intro');
+        });
+
+        // 1:1 Consultation Form submission (reuses /api/tests/lead)
+        document.getElementById('consult1on1Form').addEventListener('submit', async function (e) {
+          e.preventDefault();
+          const btn = document.getElementById('btn-submit-lead');
+          const msgEl = document.getElementById('lead-form-msg');
+
+          const ageNum = parseInt(document.getElementById('lead-age').value, 10);
+          if (Number.isNaN(ageNum) || ageNum < 18) {
+            msgEl.style.color = '#ef4444';
+            msgEl.textContent = 'Chương trình tư vấn 1:1 dành cho người từ 18 tuổi trở lên.';
+            return;
+          }
+
+          const scoreSummary = lastRenderedResult
+            ? `T:${lastRenderedResult.scores.T} | Q:${lastRenderedResult.scores.Q} | H:${lastRenderedResult.scores.H} | G:${lastRenderedResult.scores.G}`
+            : '';
+
+          const payload = {
+            test_id: 4,
+            result: lastRenderedResult ? `Type giao tiếp: ${lastRenderedResult.primary_type}` : 'Type giao tiếp',
+            details: scoreSummary,
+            full_name: document.getElementById('lead-fullname').value.trim(),
+            age: ageNum,
+            phone: document.getElementById('lead-phone').value.trim(),
+            email: '',
+            aspect: document.getElementById('lead-aspect').value.trim()
+          };
+
+          btn.disabled = true;
+          btn.textContent = 'Đang gửi đăng ký...';
+          msgEl.textContent = '';
+
+          try {
+            const resp = await fetch('/api/tests/lead', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify(payload)
+            });
+            const out = await resp.json();
+            if (!resp.ok || !out.success) {
+              throw new Error(out.error || 'Gửi đăng ký chưa thành công, vui lòng thử lại.');
+            }
+            msgEl.style.color = '#10b981';
+            msgEl.textContent = 'Đăng ký thành công! Đang chuyển hướng...';
+            setTimeout(() => {
+              window.location.href = '/thank-you.html';
+            }, 600);
+          } catch (err) {
+            msgEl.style.color = '#ef4444';
+            msgEl.textContent = err.message;
+          } finally {
+            btn.disabled = false;
+            btn.textContent = 'Đăng ký tư vấn 1:1 ngay';
+          }
+        });
+
+        // Boot: load questions from server
+        async function init() {
+          try {
+            const resp = await fetch('/api/communication-test/questions');
+            if (!resp.ok) throw new Error('Failed to load');
+            testConfig = await resp.json();
+            renderStaticIntroAndInstructions();
+
+            const savedDraft = loadDraft();
+            if (savedDraft && savedDraft.answers && Object.keys(savedDraft.answers).length > 0) {
+              const answeredCount = Object.keys(savedDraft.answers).length;
+              const banner = document.getElementById('draft-resume-banner');
+              document.getElementById('draft-resume-text').textContent =
+                `Bạn đang có bài làm dở (${answeredCount}/${testConfig.questions.length} câu đã chọn). Bạn muốn tiếp tục làm tiếp không?`;
+              banner.style.display = 'block';
+
+              document.getElementById('btn-resume-draft').onclick = function () {
+                answers = savedDraft.answers || {};
+                currentIndex = savedDraft.currentIndex || 0;
+                startedAtMs = savedDraft.startedAtMs || Date.now();
+                submissionToken = savedDraft.submissionToken || generateToken();
+                if (savedDraft.nickname) document.getElementById('opt-nickname').value = savedDraft.nickname;
+                if (savedDraft.age) document.getElementById('opt-age').value = savedDraft.age;
+
+                if (savedDraft.step === 'consent' && Object.keys(answers).length === testConfig.questions.length) {
+                  showStep('step-consent');
+                } else {
+                  renderQuestion(currentIndex);
+                  showStep('step-quiz');
+                }
+              };
+
+              document.getElementById('btn-discard-draft').onclick = function () {
+                clearDraft();
+                answers = {};
+                currentIndex = 0;
+                startedAtMs = 0;
+                submissionToken = generateToken();
+                banner.style.display = 'none';
+              };
+            } else {
+              // Nếu vừa làm xong và F5 ở màn hình kết quả, khôi phục lại kết quả trong phiên hiện tại
+              try {
+                const cachedRes = sessionStorage.getItem(LAST_RESULT_KEY);
+                if (cachedRes && window.location.hash === '#ket-qua') {
+                  const parsed = JSON.parse(cachedRes);
+                  if (parsed && parsed.result) {
+                    renderResultView(parsed.result, parsed.nickname, parsed.age);
+                    return;
+                  }
+                }
+              } catch (e) {}
+            }
+
+            showStep('step-intro');
+          } catch (err) {
+            document.getElementById('step-loading').innerHTML =
+              '<p style="color:#ef4444; font-weight:600;">Không thể tải dữ liệu bài test. Vui lòng tải lại trang.</p>';
+          }
+        }
+
+        init();
+      })();
+    </script>
+  </body>
+</html>
