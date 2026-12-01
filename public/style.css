@@ -2331,3 +2331,9 @@ input.invalid {
   background: rgba(27, 67, 50, 0.05);
 }
 
+
+/* Hide Courses and Talkshow nav tabs */
+.nav a[href$="courses.html"],
+.nav a[href$="talkshow.html"] {
+  display: none !important;
+}
