@@ -1,0 +1,1147 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Quản trị Bài test Phong cách gắn bó — The LifeSkill Hub</title>
+    <link rel="icon" href="/asset/favicon.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/admin/admin.css" />
+    <style>
+      .at-main {
+        flex: 1;
+        padding: 2rem 2.25rem;
+        overflow-y: auto;
+      }
+      .at-topbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 1rem;
+        flex-wrap: wrap;
+        margin-bottom: 1.75rem;
+      }
+      .at-topbar h1 {
+        font-size: 1.55rem;
+        color: #fff;
+        margin-bottom: 0.3rem;
+      }
+      .at-topbar p {
+        color: var(--text-muted);
+        font-size: 0.9rem;
+      }
+      .at-export-group {
+        display: flex;
+        gap: 0.65rem;
+        flex-wrap: wrap;
+      }
+      .btn-adm {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.45rem;
+        padding: 0.6rem 1.05rem;
+        border-radius: 8px;
+        font-family: inherit;
+        font-size: 0.86rem;
+        font-weight: 600;
+        cursor: pointer;
+        border: 1px solid transparent;
+        text-decoration: none;
+        transition: all 0.18s ease;
+      }
+      .btn-adm-emerald {
+        background: var(--primary-color);
+        color: #fff;
+      }
+      .btn-adm-emerald:hover {
+        background: var(--primary-hover);
+      }
+      .btn-adm-outline {
+        background: var(--bg-tertiary);
+        border-color: var(--border-color);
+        color: var(--text-main);
+      }
+      .btn-adm-outline:hover {
+        border-color: var(--accent-blue);
+        color: #fff;
+      }
+      .btn-adm-outline.active-tab {
+        background: rgba(59, 130, 246, 0.2);
+        border-color: #3b82f6;
+        color: #fff;
+      }
+      .btn-adm-blue {
+        background: rgba(59, 130, 246, 0.18);
+        border-color: rgba(59, 130, 246, 0.4);
+        color: #93c5fd;
+      }
+      .btn-adm-blue:hover {
+        background: #3b82f6;
+        color: #fff;
+      }
+      .btn-adm-danger {
+        background: rgba(239, 68, 68, 0.16);
+        border-color: rgba(239, 68, 68, 0.4);
+        color: #fca5a5;
+      }
+      .btn-adm-danger:hover {
+        background: #ef4444;
+        color: #fff;
+      }
+
+      /* KPI & Stats */
+      .stats-kpi-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+        gap: 1rem;
+        margin-bottom: 1.25rem;
+      }
+      .kpi-card {
+        background: var(--bg-secondary);
+        border: 1px solid var(--border-color);
+        border-radius: 12px;
+        padding: 1.15rem 1.25rem;
+      }
+      .kpi-label {
+        font-size: 0.8rem;
+        color: var(--text-muted);
+        margin-bottom: 0.4rem;
+      }
+      .kpi-val {
+        font-size: 1.6rem;
+        font-weight: 700;
+        color: #fff;
+      }
+
+      .stats-panels-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 1rem;
+        margin-bottom: 1.75rem;
+      }
+      .stat-panel {
+        background: var(--bg-secondary);
+        border: 1px solid var(--border-color);
+        border-radius: 12px;
+        padding: 1.2rem;
+      }
+      .stat-panel h3 {
+        font-size: 0.92rem;
+        color: #fff;
+        margin-bottom: 0.9rem;
+      }
+      .dist-row {
+        margin-bottom: 0.65rem;
+      }
+      .dist-row:last-child {
+        margin-bottom: 0;
+      }
+      .dist-head {
+        display: flex;
+        justify-content: space-between;
+        font-size: 0.82rem;
+        color: var(--text-main);
+        margin-bottom: 0.25rem;
+      }
+      .dist-track {
+        height: 7px;
+        background: var(--bg-tertiary);
+        border-radius: 999px;
+        overflow: hidden;
+      }
+      .dist-fill {
+        height: 100%;
+        background: linear-gradient(90deg, #10b981, #3b82f6);
+        border-radius: 999px;
+      }
+      .daily-list {
+        max-height: 175px;
+        overflow-y: auto;
+        display: grid;
+        gap: 0.4rem;
+      }
+      .daily-item {
+        display: flex;
+        justify-content: space-between;
+        padding: 0.4rem 0.65rem;
+        background: var(--bg-tertiary);
+        border-radius: 6px;
+        font-size: 0.82rem;
+      }
+
+      /* Filters */
+      .filters-card {
+        background: var(--bg-secondary);
+        border: 1px solid var(--border-color);
+        border-radius: 12px;
+        padding: 1.15rem;
+        margin-bottom: 1.25rem;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+        gap: 0.85rem;
+        align-items: end;
+      }
+      .flt-group label {
+        display: block;
+        font-size: 0.78rem;
+        color: var(--text-muted);
+        margin-bottom: 0.35rem;
+      }
+      .flt-input, .flt-select {
+        width: 100%;
+        padding: 0.58rem 0.75rem;
+        border-radius: 8px;
+        background: var(--bg-tertiary);
+        border: 1px solid var(--border-color);
+        color: var(--text-main);
+        font-family: inherit;
+        font-size: 0.86rem;
+      }
+      .flt-input:focus, .flt-select:focus {
+        outline: none;
+        border-color: var(--primary-color);
+      }
+
+      /* Table */
+      .at-table-wrap {
+        background: var(--bg-secondary);
+        border: 1px solid var(--border-color);
+        border-radius: 12px;
+        overflow: hidden;
+      }
+      .at-table-scroll {
+        overflow-x: auto;
+      }
+      .at-table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 0.85rem;
+      }
+      .at-table th, .at-table td {
+        padding: 0.85rem 1rem;
+        text-align: left;
+        border-bottom: 1px solid var(--border-color);
+        vertical-align: middle;
+      }
+      .at-table th {
+        background: rgba(255, 255, 255, 0.03);
+        color: var(--text-muted);
+        font-weight: 600;
+        font-size: 0.77rem;
+        text-transform: uppercase;
+        letter-spacing: 0.03em;
+      }
+      .at-table tr:hover td {
+        background: rgba(255, 255, 255, 0.02);
+      }
+
+      .style-chip {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.3rem;
+        padding: 0.25rem 0.65rem;
+        border-radius: 999px;
+        font-size: 0.78rem;
+        font-weight: 600;
+        white-space: nowrap;
+      }
+      .chip-secure { background: rgba(16, 185, 129, 0.16); color: #6ee7b7; }
+      .chip-anxious { background: rgba(245, 158, 11, 0.18); color: #fcd34d; }
+      .chip-avoidant { background: rgba(59, 130, 246, 0.18); color: #93c5fd; }
+      .chip-fearful { background: rgba(239, 68, 68, 0.18); color: #fca5a5; }
+
+      .mini-tag {
+        display: inline-block;
+        padding: 0.14rem 0.45rem;
+        border-radius: 5px;
+        font-size: 0.72rem;
+        font-weight: 600;
+        margin-top: 0.22rem;
+      }
+      .tag-warn {
+        background: rgba(245, 158, 11, 0.18);
+        color: #fcd34d;
+      }
+      .tag-danger {
+        background: rgba(239, 68, 68, 0.18);
+        color: #fca5a5;
+      }
+
+      .pagination-bar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0.9rem 1.1rem;
+        font-size: 0.85rem;
+        color: var(--text-muted);
+        flex-wrap: wrap;
+        gap: 0.75rem;
+      }
+
+      /* Detail Modal */
+      .at-modal-backdrop {
+        display: none;
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.74);
+        z-index: 9999;
+        align-items: center;
+        justify-content: center;
+        padding: 1.25rem;
+      }
+      .at-modal-backdrop.open {
+        display: flex;
+      }
+      .at-modal-box {
+        background: var(--bg-secondary);
+        border: 1px solid var(--border-color);
+        border-radius: 14px;
+        max-width: 960px;
+        width: 100%;
+        max-height: 90vh;
+        display: flex;
+        flex-direction: column;
+        box-shadow: var(--shadow-lg);
+      }
+      .at-modal-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1.15rem 1.4rem;
+        border-bottom: 1px solid var(--border-color);
+      }
+      .at-modal-body {
+        padding: 1.35rem 1.4rem;
+        overflow-y: auto;
+      }
+      .at-modal-footer {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1rem 1.4rem;
+        border-top: 1px solid var(--border-color);
+      }
+
+      .meta-summary-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+        gap: 0.75rem;
+        margin-bottom: 1.25rem;
+      }
+      .meta-item-box {
+        background: var(--bg-tertiary);
+        padding: 0.75rem 0.9rem;
+        border-radius: 8px;
+        font-size: 0.83rem;
+      }
+      .meta-item-box span {
+        display: block;
+        color: var(--text-muted);
+        font-size: 0.75rem;
+        margin-bottom: 0.2rem;
+      }
+
+      .axis-bars-card {
+        background: var(--bg-tertiary);
+        border: 1px solid var(--border-color);
+        border-radius: 10px;
+        padding: 1rem 1.15rem;
+        margin-bottom: 1.35rem;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 1.1rem;
+      }
+      .axis-bar-head {
+        display: flex;
+        justify-content: space-between;
+        font-size: 0.85rem;
+        margin-bottom: 0.4rem;
+      }
+      .axis-bar-track {
+        position: relative;
+        height: 10px;
+        background: rgba(255, 255, 255, 0.08);
+        border-radius: 999px;
+        overflow: hidden;
+      }
+      .axis-cutoff-mark {
+        position: absolute;
+        left: 57.14%;
+        top: 0;
+        bottom: 0;
+        width: 2px;
+        background: rgba(255, 255, 255, 0.55);
+        z-index: 2;
+      }
+      .axis-bar-fill-anx {
+        height: 100%;
+        background: linear-gradient(90deg, #f59e0b, #ef4444);
+        border-radius: 999px;
+      }
+      .axis-bar-fill-avd {
+        height: 100%;
+        background: linear-gradient(90deg, #3b82f6, #6366f1);
+        border-radius: 999px;
+      }
+
+      .dim-section-title {
+        font-size: 0.95rem;
+        font-weight: 700;
+        color: #fff;
+        margin: 1.1rem 0 0.65rem;
+        padding-bottom: 0.4rem;
+        border-bottom: 1px solid var(--border-color);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .q-answer-list {
+        display: grid;
+        gap: 0.7rem;
+      }
+      .q-answer-item {
+        background: var(--bg-tertiary);
+        border: 1px solid var(--border-color);
+        border-radius: 8px;
+        padding: 0.85rem 1rem;
+      }
+      .q-answer-item.high-score {
+        border-color: rgba(245, 158, 11, 0.5);
+        background: rgba(245, 158, 11, 0.05);
+      }
+      .q-answer-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        margin-bottom: 0.35rem;
+        font-size: 0.8rem;
+        color: var(--text-muted);
+      }
+      .q-answer-prompt {
+        font-size: 0.89rem;
+        color: #fff;
+        font-weight: 500;
+        margin-bottom: 0.5rem;
+        line-height: 1.5;
+      }
+      .q-answer-selected {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        font-size: 0.84rem;
+        color: #d1fae5;
+        background: rgba(16, 185, 129, 0.08);
+        border-left: 3px solid var(--primary-color);
+        padding: 0.48rem 0.75rem;
+        border-radius: 0 6px 6px 0;
+      }
+      .q-answer-selected.eff-high {
+        color: #fde68a;
+        background: rgba(245, 158, 11, 0.11);
+        border-left-color: #f59e0b;
+      }
+      .rev-badge {
+        display: inline-block;
+        padding: 0.12rem 0.45rem;
+        border-radius: 4px;
+        background: rgba(168, 85, 247, 0.2);
+        color: #d8b4fe;
+        font-size: 0.73rem;
+        font-weight: 600;
+      }
+
+      @media (max-width: 860px) {
+        .app-container {
+          flex-direction: column;
+        }
+        .sidebar {
+          width: 100%;
+          padding: 1.2rem;
+        }
+        .at-main {
+          padding: 1.25rem 1rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="app-container">
+      <aside class="sidebar">
+        <div class="sidebar-brand">
+          <h2>The Lifeskill Hub</h2>
+          <span class="badge">ADMIN</span>
+        </div>
+        <nav class="sidebar-nav">
+          <a href="/admin/index.html" class="nav-item" style="text-decoration: none;">
+            <span class="icon">🏠</span> Bảng điều khiển chính
+          </a>
+
+          <div style="margin: 1.25rem 0 0.5rem 1rem; font-size: 0.75rem; text-transform: uppercase; color: #64748b; font-weight: bold; letter-spacing: 0.05em;">
+            Nghiên cứu &amp; Bài test
+          </div>
+          <a href="/admin/attachment-test" class="nav-item active" style="text-decoration: none;">
+            <span class="icon">🧩</span> Test Phong cách Gắn bó
+          </a>
+          <a href="/admin/communication-test" class="nav-item" style="text-decoration: none;">
+            <span class="icon">💬</span> Test Type Giao tiếp
+          </a>
+          <a href="/admin/interviews.html" class="nav-item" style="text-decoration: none;">
+            <span class="icon">🎙️</span> Phỏng vấn sâu
+          </a>
+        </nav>
+        <div class="sidebar-footer">
+          <a href="/take-test-attachment.html" target="_blank" class="btn-back-home" style="margin-bottom: 0.5rem; display: block;">
+            ↗ Mở trang Bài test Gắn bó
+          </a>
+          <a href="/" class="btn-back-home">← Về trang chủ</a>
+        </div>
+      </aside>
+
+      <main class="at-main">
+        <header class="at-topbar">
+          <div>
+            <h1>Quản trị Bài test “Phong cách gắn bó”</h1>
+            <p>Xem trực quan từng lượt làm, đọc nguyên văn 24 câu hỏi &amp; mức độ đồng ý, lọc dữ liệu và xuất CSV tiếng Việt.</p>
+          </div>
+          <div class="at-export-group">
+            <button type="button" class="btn-adm btn-adm-outline" id="btn-export-raw">
+              📊 Xuất CSV Số liệu thô (1–7)
+            </button>
+            <button type="button" class="btn-adm btn-adm-emerald" id="btn-export-readable">
+              📥 Xuất CSV Chi tiết (Có câu hỏi &amp; chữ)
+            </button>
+          </div>
+        </header>
+
+        <!-- KPI tổng quan -->
+        <section class="stats-kpi-grid">
+          <div class="kpi-card">
+            <div class="kpi-label">Tổng số lượt đã lưu</div>
+            <div class="kpi-val" id="kpi-total">0</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Điểm Lo âu trung bình</div>
+            <div class="kpi-val" id="kpi-anx">0.00 <span style="font-size:0.9rem;color:var(--text-muted);font-weight:500;">/ 7</span></div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Điểm Né tránh trung bình</div>
+            <div class="kpi-val" id="kpi-avd">0.00 <span style="font-size:0.9rem;color:var(--text-muted);font-weight:500;">/ 7</span></div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Cần kiểm tra chất lượng (&lt;90s / trùng đáp án)</div>
+            <div class="kpi-val" id="kpi-warn">0</div>
+          </div>
+        </section>
+
+        <section class="stats-panels-grid">
+          <div class="stat-panel">
+            <h3>Phân bố Phong cách gắn bó</h3>
+            <div id="stat-styles-body"><span style="color: var(--text-muted); font-size: 0.85rem;">Đang tải...</span></div>
+          </div>
+          <div class="stat-panel">
+            <h3>Phân bố theo Giới tính</h3>
+            <div id="stat-genders-body"><span style="color: var(--text-muted); font-size: 0.85rem;">Đang tải...</span></div>
+          </div>
+          <div class="stat-panel">
+            <h3>Số lượt theo ngày (gần nhất)</h3>
+            <div id="stat-days-body" class="daily-list"><span style="color: var(--text-muted); font-size: 0.85rem;">Đang tải...</span></div>
+          </div>
+        </section>
+
+        <!-- Bộ lọc -->
+        <section class="filters-card">
+          <div class="flt-group">
+            <label for="flt-style">Phong cách gắn bó</label>
+            <select id="flt-style" class="flt-select">
+              <option value="">-- Tất cả --</option>
+              <option value="An toàn">🟢 An toàn</option>
+              <option value="Lo âu – bận tâm">🟠 Lo âu – bận tâm</option>
+              <option value="Xa cách – né tránh">🔵 Xa cách – né tránh</option>
+              <option value="Sợ hãi – né tránh">🔴 Sợ hãi – né tránh</option>
+            </select>
+          </div>
+          <div class="flt-group">
+            <label for="flt-gender">Giới tính</label>
+            <select id="flt-gender" class="flt-select">
+              <option value="">-- Tất cả --</option>
+              <option value="Nữ">Nữ</option>
+              <option value="Nam">Nam</option>
+              <option value="Khác">Khác</option>
+              <option value="Không muốn nêu">Không muốn nêu</option>
+            </select>
+          </div>
+          <div class="flt-group">
+            <label for="flt-rel">Tình trạng MQH</label>
+            <select id="flt-rel" class="flt-select">
+              <option value="">-- Tất cả --</option>
+              <option value="Độc thân">Độc thân</option>
+              <option value="Đang hẹn hò">Đang hẹn hò</option>
+              <option value="Có người yêu ổn định">Có người yêu ổn định</option>
+              <option value="Đã kết hôn">Đã kết hôn</option>
+              <option value="Khác">Khác</option>
+            </select>
+          </div>
+          <div class="flt-group">
+            <label for="flt-quality">Chất lượng bài làm</label>
+            <select id="flt-quality" class="flt-select">
+              <option value="">-- Tất cả --</option>
+              <option value="valid">Hợp lệ (≥ 90 giây)</option>
+              <option value="fast">Làm nhanh (&lt; 90 giây)</option>
+            </select>
+          </div>
+          <div class="flt-group">
+            <label for="flt-from">Từ ngày</label>
+            <input type="date" id="flt-from" class="flt-input" />
+          </div>
+          <div class="flt-group">
+            <label for="flt-to">Đến ngày</label>
+            <input type="date" id="flt-to" class="flt-input" />
+          </div>
+          <div class="flt-group">
+            <label for="flt-sort">Sắp xếp</label>
+            <select id="flt-sort" class="flt-select">
+              <option value="desc">Mới nhất trước</option>
+              <option value="asc">Cũ nhất trước</option>
+            </select>
+          </div>
+          <div class="flt-group" style="display: flex; gap: 0.5rem;">
+            <button type="button" class="btn-adm btn-adm-emerald" id="btn-apply-filter" style="flex: 1; justify-content: center;">
+              Lọc
+            </button>
+            <button type="button" class="btn-adm btn-adm-outline" id="btn-reset-filter">
+              Xóa lọc
+            </button>
+          </div>
+        </section>
+
+        <!-- Bảng danh sách -->
+        <section class="at-table-wrap">
+          <div class="at-table-scroll">
+            <table class="at-table">
+              <thead>
+                <tr>
+                  <th>Thời gian nộp</th>
+                  <th>Phong cách gắn bó</th>
+                  <th>Điểm (Lo âu · Né tránh)</th>
+                  <th>Tuổi / Giới tính / Quận</th>
+                  <th>Hoàn cảnh &amp; MQH</th>
+                  <th>Thời gian làm</th>
+                  <th>Thao tác</th>
+                </tr>
+              </thead>
+              <tbody id="responses-tbody">
+                <tr>
+                  <td colspan="7" style="text-align: center; padding: 2rem; color: var(--text-muted);">
+                    Đang tải dữ liệu...
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="pagination-bar">
+            <div id="pagination-summary">Trang 1 / 1</div>
+            <div style="display: flex; gap: 0.5rem;">
+              <button type="button" class="btn-adm btn-adm-outline" id="btn-prev-page">← Trang trước</button>
+              <button type="button" class="btn-adm btn-adm-outline" id="btn-next-page">Trang sau →</button>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <!-- Modal Chi tiết bản ghi -->
+    <div class="at-modal-backdrop" id="detail-modal">
+      <div class="at-modal-box">
+        <div class="at-modal-header">
+          <h2 style="font-size: 1.15rem; color: #fff;">Chi tiết lượt làm Bài test Gắn bó (24 câu)</h2>
+          <button type="button" class="btn-adm btn-adm-outline" id="btn-close-detail">Đóng ✕</button>
+        </div>
+        <div class="at-modal-body" id="detail-modal-body">
+          Đang tải...
+        </div>
+        <div class="at-modal-footer">
+          <button type="button" class="btn-adm btn-adm-danger" id="btn-delete-in-modal">
+            🗑️ Xóa vĩnh viễn bản ghi này
+          </button>
+          <button type="button" class="btn-adm btn-adm-outline" id="btn-close-detail-bottom">
+            Đóng
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      (function () {
+        let currentPage = 1;
+        let totalPages = 1;
+        let activeDetailId = null;
+        let activeDetailData = null;
+        let questionViewMode = 'grouped'; // 'grouped' | 'sequential'
+
+        function escapeHtml(val) {
+          if (val === null || val === undefined) return '';
+          return String(val)
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;')
+            .replace(/'/g, '&#39;');
+        }
+
+        function formatStyleBadge(style) {
+          if (!style) return '<span style="color:var(--text-muted)">—</span>';
+          let cls = 'chip-secure';
+          let icon = '🟢';
+          if (style.includes('Lo âu')) {
+            cls = 'chip-anxious';
+            icon = '🟠';
+          } else if (style.includes('Xa cách')) {
+            cls = 'chip-avoidant';
+            icon = '🔵';
+          } else if (style.includes('Sợ hãi')) {
+            cls = 'chip-fearful';
+            icon = '🔴';
+          }
+          return `<span class="style-chip ${cls}">${icon} ${escapeHtml(style)}</span>`;
+        }
+
+        function formatDuration(sec) {
+          const s = Number(sec) || 0;
+          const m = Math.floor(s / 60);
+          const r = s % 60;
+          return m > 0 ? `${m}p ${r}s (${s}s)` : `${s} giây`;
+        }
+
+        function getFilterQueryString(includePagination) {
+          const params = new URLSearchParams();
+          const style = document.getElementById('flt-style').value;
+          const gender = document.getElementById('flt-gender').value;
+          const rel = document.getElementById('flt-rel').value;
+          const quality = document.getElementById('flt-quality').value;
+          const dateFrom = document.getElementById('flt-from').value;
+          const dateTo = document.getElementById('flt-to').value;
+          const sort = document.getElementById('flt-sort').value;
+
+          if (style) params.set('style', style);
+          if (gender) params.set('gender', gender);
+          if (rel) params.set('relationship_status', rel);
+          if (quality) params.set('quality', quality);
+          if (dateFrom) params.set('date_from', dateFrom);
+          if (dateTo) params.set('date_to', dateTo);
+          if (sort) params.set('sort', sort);
+
+          if (includePagination) {
+            params.set('page', String(currentPage));
+            params.set('limit', '20');
+          }
+          return params.toString();
+        }
+
+        async function loadStats() {
+          try {
+            const resp = await fetch('/admin/api/attachment-test/stats');
+            if (!resp.ok) throw new Error('Stats error');
+            const data = await resp.json();
+
+            const total = data.total || 0;
+            document.getElementById('kpi-total').textContent = String(total);
+            document.getElementById('kpi-anx').innerHTML =
+              `${Number(data.avg_anxiety || 0).toFixed(2)} <span style="font-size:0.9rem;color:var(--text-muted);font-weight:500;">/ 7</span>`;
+            document.getElementById('kpi-avd').innerHTML =
+              `${Number(data.avg_avoidance || 0).toFixed(2)} <span style="font-size:0.9rem;color:var(--text-muted);font-weight:500;">/ 7</span>`;
+            document.getElementById('kpi-warn').textContent = String(data.quality_warning_count || 0);
+
+            const stylesEl = document.getElementById('stat-styles-body');
+            if (!data.by_style || data.by_style.length === 0) {
+              stylesEl.innerHTML = '<span style="color:var(--text-muted);font-size:0.84rem;">Chưa có dữ liệu.</span>';
+            } else {
+              stylesEl.innerHTML = data.by_style
+                .map((item) => {
+                  const pct = total > 0 ? Math.round((item.count / total) * 100) : 0;
+                  return `
+                    <div class="dist-row">
+                      <div class="dist-head">
+                        <span>${escapeHtml(item.style)}</span>
+                        <span>${item.count} (${pct}%)</span>
+                      </div>
+                      <div class="dist-track"><div class="dist-fill" style="width:${pct}%"></div></div>
+                    </div>
+                  `;
+                })
+                .join('');
+            }
+
+            const gendersEl = document.getElementById('stat-genders-body');
+            if (!data.by_gender || data.by_gender.length === 0) {
+              gendersEl.innerHTML = '<span style="color:var(--text-muted);font-size:0.84rem;">Chưa có dữ liệu.</span>';
+            } else {
+              gendersEl.innerHTML = data.by_gender
+                .map((item) => {
+                  const pct = total > 0 ? Math.round((item.count / total) * 100) : 0;
+                  return `
+                    <div class="dist-row">
+                      <div class="dist-head">
+                        <span>${escapeHtml(item.gender)}</span>
+                        <span>${item.count} (${pct}%)</span>
+                      </div>
+                      <div class="dist-track"><div class="dist-fill" style="width:${pct}%"></div></div>
+                    </div>
+                  `;
+                })
+                .join('');
+            }
+
+            const daysEl = document.getElementById('stat-days-body');
+            if (!data.by_day || data.by_day.length === 0) {
+              daysEl.innerHTML = '<span style="color:var(--text-muted);font-size:0.84rem;">Chưa có dữ liệu.</span>';
+            } else {
+              daysEl.innerHTML = data.by_day
+                .slice()
+                .reverse()
+                .map(
+                  (d) => `
+                  <div class="daily-item">
+                    <span>${escapeHtml(d.day)}</span>
+                    <strong>${d.count} lượt</strong>
+                  </div>
+                `
+                )
+                .join('');
+            }
+          } catch (err) {
+            console.error(err);
+          }
+        }
+
+        async function loadResponses() {
+          const tbody = document.getElementById('responses-tbody');
+          try {
+            const qs = getFilterQueryString(true);
+            const resp = await fetch(`/admin/api/attachment-test/responses?${qs}`);
+            if (!resp.ok) throw new Error('List error');
+            const data = await resp.json();
+
+            totalPages = data.total_pages || 1;
+            document.getElementById('pagination-summary').textContent =
+              `Hiển thị ${(data.items || []).length} / ${data.total || 0} bản ghi — Trang ${data.page} / ${totalPages}`;
+
+            document.getElementById('btn-prev-page').disabled = data.page <= 1;
+            document.getElementById('btn-next-page').disabled = data.page >= totalPages;
+
+            if (!data.items || data.items.length === 0) {
+              tbody.innerHTML =
+                '<tr><td colspan="7" style="text-align:center;padding:2rem;color:var(--text-muted);">Không có bản ghi nào khớp điều kiện.</td></tr>';
+              return;
+            }
+
+            tbody.innerHTML = data.items
+              .map((row) => {
+                const timeStr = new Date(row.submitted_at).toLocaleString('vi-VN');
+                const anxStr = Number(row.anxiety_score || 0).toFixed(2);
+                const avdStr = Number(row.avoidance_score || 0).toFixed(2);
+
+                const profileParts = [
+                  row.age ? `${escapeHtml(row.age)} tuổi` : null,
+                  row.gender ? escapeHtml(row.gender) : null,
+                  row.district ? escapeHtml(row.district) : null
+                ].filter(Boolean);
+
+                const ctxParts = [
+                  row.occupation ? escapeHtml(row.occupation) : null,
+                  row.relationship_status ? escapeHtml(row.relationship_status) : null,
+                  row.num_relationships !== null && row.num_relationships !== ''
+                    ? `${escapeHtml(row.num_relationships)} MQH`
+                    : null
+                ].filter(Boolean);
+
+                let qualityBadges = '';
+                if (row.quality_fast) {
+                  qualityBadges += '<div><span class="mini-tag tag-warn">⚠️ Làm nhanh &lt;90s</span></div>';
+                }
+                if (row.quality_flat) {
+                  qualityBadges += '<div><span class="mini-tag tag-danger">⚠️ Chọn 1 đáp án</span></div>';
+                }
+
+                const nearBadge = row.near_threshold
+                  ? '<div><span class="mini-tag tag-warn">Sát ngưỡng 4.0</span></div>'
+                  : '';
+
+                return `
+                  <tr>
+                    <td>${escapeHtml(timeStr)}</td>
+                    <td>${formatStyleBadge(row.style)}</td>
+                    <td>
+                      <div>Lo âu: <strong style="color:#fcd34d">${anxStr}</strong> · Né tránh: <strong style="color:#93c5fd">${avdStr}</strong></div>
+                      ${nearBadge}
+                    </td>
+                    <td>${profileParts.length ? profileParts.join(' · ') : '<span style="color:var(--text-muted)">—</span>'}</td>
+                    <td>${ctxParts.length ? ctxParts.join(' · ') : '<span style="color:var(--text-muted)">—</span>'}</td>
+                    <td>
+                      <div>${escapeHtml(formatDuration(row.duration_seconds))}</div>
+                      ${qualityBadges}
+                    </td>
+                    <td style="white-space: nowrap;">
+                      <button type="button" class="btn-adm btn-adm-blue" style="padding:0.38rem 0.7rem;font-size:0.8rem;" data-view-id="${escapeHtml(row.response_id)}">
+                        Chi tiết
+                      </button>
+                      <button type="button" class="btn-adm btn-adm-danger" style="padding:0.38rem 0.7rem;font-size:0.8rem;" data-del-id="${escapeHtml(row.response_id)}">
+                        Xóa
+                      </button>
+                    </td>
+                  </tr>
+                `;
+              })
+              .join('');
+
+            tbody.querySelectorAll('[data-view-id]').forEach((btn) => {
+              btn.addEventListener('click', () => openDetailModal(btn.getAttribute('data-view-id')));
+            });
+            tbody.querySelectorAll('[data-del-id]').forEach((btn) => {
+              btn.addEventListener('click', () => confirmAndDelete(btn.getAttribute('data-del-id')));
+            });
+          } catch (err) {
+            tbody.innerHTML =
+              '<tr><td colspan="7" style="text-align:center;padding:2rem;color:#fca5a5;">Lỗi tải danh sách bản ghi.</td></tr>';
+          }
+        }
+
+        function renderQuestionItem(q) {
+          const isHigh = q.effective_score !== null && q.effective_score >= 5;
+          const revHtml = q.is_reversed
+            ? `<span class="rev-badge">🔄 Câu đảo ngược (8 − ${q.raw_value} = ${q.effective_score}/7)</span>`
+            : '';
+
+          return `
+            <div class="q-answer-item ${isHigh ? 'high-score' : ''}">
+              <div class="q-answer-top">
+                <span><strong>Câu ${q.question_number}</strong> (${escapeHtml(q.question_id)}) · Trục <strong>${escapeHtml(q.dimension_label)}</strong></span>
+                ${revHtml}
+              </div>
+              <div class="q-answer-prompt">${escapeHtml(q.prompt)}</div>
+              <div class="q-answer-selected ${isHigh ? 'eff-high' : ''}">
+                <span>Người làm chọn: <strong>${q.raw_value} — ${escapeHtml(q.scale_label)}</strong></span>
+                <span>Điểm quy đổi ${escapeHtml(q.dimension_label)}: <strong>${q.effective_score} / 7</strong> ${isHigh ? '⚠️' : ''}</span>
+              </div>
+            </div>
+          `;
+        }
+
+        function renderDetailModalContent() {
+          const bodyEl = document.getElementById('detail-modal-body');
+          if (!activeDetailData) return;
+
+          const r = activeDetailData.record;
+          const qs = activeDetailData.questions || [];
+          const anxScore = Number(r.anxiety_score || 0);
+          const avdScore = Number(r.avoidance_score || 0);
+          const anxPct = Math.min(100, Math.round((anxScore / 7) * 100));
+          const avdPct = Math.min(100, Math.round((avdScore / 7) * 100));
+
+          let qualityStatus = '✅ Nghiêm túc / Hợp lệ';
+          if (r.quality_fast && r.quality_flat) qualityStatus = '⚠️ Làm quá nhanh (&lt;90s) &amp; Trùng đáp án';
+          else if (r.quality_fast) qualityStatus = '⚠️ Làm nhanh (&lt;90s)';
+          else if (r.quality_flat) qualityStatus = '⚠️ Chọn trùng 1 đáp án cho cả 24 câu';
+
+          let questionsBodyHtml = '';
+          if (questionViewMode === 'grouped') {
+            const anxQs = qs.filter((q) => q.dimension === 'A');
+            const avdQs = qs.filter((q) => q.dimension === 'V');
+            questionsBodyHtml = `
+              <div class="dim-section-title">
+                <span>🟠 Nhóm 1: Trục Lo âu (12 câu lẻ)</span>
+                <span style="color:#fcd34d;font-size:0.86rem;">Trung bình: ${anxScore.toFixed(2)} / 7</span>
+              </div>
+              <div class="q-answer-list">${anxQs.map(renderQuestionItem).join('')}</div>
+
+              <div class="dim-section-title" style="margin-top:1.5rem;">
+                <span>🔵 Nhóm 2: Trục Né tránh (12 câu chẵn)</span>
+                <span style="color:#93c5fd;font-size:0.86rem;">Trung bình: ${avdScore.toFixed(2)} / 7</span>
+              </div>
+              <div class="q-answer-list">${avdQs.map(renderQuestionItem).join('')}</div>
+            `;
+          } else {
+            questionsBodyHtml = `
+              <div class="q-answer-list" style="margin-top:0.85rem;">
+                ${qs.map(renderQuestionItem).join('')}
+              </div>
+            `;
+          }
+
+          bodyEl.innerHTML = `
+            <div class="meta-summary-grid">
+              <div class="meta-item-box"><span>Phong cách kết luận</span><div>${formatStyleBadge(r.style)}</div></div>
+              <div class="meta-item-box"><span>Thời điểm nộp</span><strong>${escapeHtml(new Date(r.submitted_at).toLocaleString('vi-VN'))}</strong></div>
+              <div class="meta-item-box"><span>Thời gian hoàn thành</span><strong>${escapeHtml(formatDuration(r.duration_seconds))}</strong></div>
+              <div class="meta-item-box"><span>Đánh giá chất lượng</span><strong>${qualityStatus}</strong></div>
+              <div class="meta-item-box"><span>Tuổi / Giới tính</span><strong>${escapeHtml(r.age || '—')} tuổi · ${escapeHtml(r.gender || 'Không nêu')}</strong></div>
+              <div class="meta-item-box"><span>Nơi ở &amp; TG tại TP.HCM</span><strong>${escapeHtml(r.district || '—')} (${escapeHtml(r.years_in_hcmc || '—')})</strong></div>
+              <div class="meta-item-box"><span>Công việc hiện tại</span><strong>${escapeHtml(r.occupation || 'Không nêu')}</strong></div>
+              <div class="meta-item-box"><span>Sống cùng</span><strong>${escapeHtml(r.living_with || 'Không nêu')}</strong></div>
+              <div class="meta-item-box"><span>Tình trạng mối quan hệ</span><strong>${escapeHtml(r.relationship_status || 'Không nêu')}</strong></div>
+              <div class="meta-item-box"><span>Số MQH nghiêm túc đã có</span><strong>${escapeHtml(r.num_relationships !== null && r.num_relationships !== '' ? r.num_relationships : 'Không nêu')}</strong></div>
+            </div>
+
+            <div class="axis-bars-card">
+              <div>
+                <div class="axis-bar-head">
+                  <span><strong>Điểm Lo âu</strong> (Ngưỡng phân loại: 4.0)</span>
+                  <strong style="color:#fcd34d">${anxScore.toFixed(2)} / 7</strong>
+                </div>
+                <div class="axis-bar-track">
+                  <div class="axis-cutoff-mark" title="Ngưỡng 4.0"></div>
+                  <div class="axis-bar-fill-anx" style="width:${anxPct}%"></div>
+                </div>
+              </div>
+              <div>
+                <div class="axis-bar-head">
+                  <span><strong>Điểm Né tránh</strong> (Ngưỡng phân loại: 4.0)</span>
+                  <strong style="color:#93c5fd">${avdScore.toFixed(2)} / 7</strong>
+                </div>
+                <div class="axis-bar-track">
+                  <div class="axis-cutoff-mark" title="Ngưỡng 4.0"></div>
+                  <div class="axis-bar-fill-avd" style="width:${avdPct}%"></div>
+                </div>
+              </div>
+            </div>
+
+            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.65rem;margin-bottom:0.5rem;">
+              <h3 style="font-size:1rem;color:#fff;margin:0;">Chi tiết 24 câu trả lời (Các câu điểm quy đổi ≥ 5/7 được đánh dấu nổi bật ⚠️)</h3>
+              <div style="display:flex;gap:0.45rem;">
+                <button type="button" class="btn-adm btn-adm-outline ${questionViewMode === 'grouped' ? 'active-tab' : ''}" id="btn-mode-grouped" style="padding:0.38rem 0.75rem;font-size:0.8rem;">
+                  Chia theo 2 trục (Lo âu / Né tránh)
+                </button>
+                <button type="button" class="btn-adm btn-adm-outline ${questionViewMode === 'sequential' ? 'active-tab' : ''}" id="btn-mode-seq" style="padding:0.38rem 0.75rem;font-size:0.8rem;">
+                  Thứ tự Câu 1 → 24
+                </button>
+              </div>
+            </div>
+
+            ${questionsBodyHtml}
+          `;
+
+          document.getElementById('btn-mode-grouped').addEventListener('click', function () {
+            questionViewMode = 'grouped';
+            renderDetailModalContent();
+          });
+          document.getElementById('btn-mode-seq').addEventListener('click', function () {
+            questionViewMode = 'sequential';
+            renderDetailModalContent();
+          });
+        }
+
+        async function openDetailModal(id) {
+          activeDetailId = id;
+          activeDetailData = null;
+          const modal = document.getElementById('detail-modal');
+          const bodyEl = document.getElementById('detail-modal-body');
+          bodyEl.innerHTML = '<p style="color:var(--text-muted)">Đang tải chi tiết bản ghi...</p>';
+          modal.classList.add('open');
+
+          try {
+            const resp = await fetch(`/admin/api/attachment-test/responses/${encodeURIComponent(id)}`);
+            if (!resp.ok) throw new Error('Not found');
+            activeDetailData = await resp.json();
+            renderDetailModalContent();
+          } catch (err) {
+            bodyEl.innerHTML = '<p style="color:#fca5a5">Không thể tải chi tiết bản ghi.</p>';
+          }
+        }
+
+        function closeDetailModal() {
+          document.getElementById('detail-modal').classList.remove('open');
+          activeDetailId = null;
+          activeDetailData = null;
+        }
+
+        async function confirmAndDelete(id) {
+          if (!id) return;
+          const ok = window.confirm(
+            'XÁC NHẬN XÓA: Bạn có chắc chắn muốn xóa vĩnh viễn bản ghi bài test này khỏi cơ sở dữ liệu không? Thao tác này không thể hoàn tác.'
+          );
+          if (!ok) return;
+
+          try {
+            const resp = await fetch(`/admin/api/attachment-test/responses/${encodeURIComponent(id)}`, {
+              method: 'DELETE'
+            });
+            const out = await resp.json();
+            if (!resp.ok || !out.success) {
+              alert(out.error || 'Xóa không thành công.');
+              return;
+            }
+            if (activeDetailId === id) {
+              closeDetailModal();
+            }
+            await Promise.all([loadStats(), loadResponses()]);
+          } catch (err) {
+            alert('Lỗi kết nối khi xóa bản ghi.');
+          }
+        }
+
+        document.getElementById('btn-apply-filter').addEventListener('click', function () {
+          currentPage = 1;
+          loadResponses();
+        });
+
+        document.getElementById('btn-reset-filter').addEventListener('click', function () {
+          document.getElementById('flt-style').value = '';
+          document.getElementById('flt-gender').value = '';
+          document.getElementById('flt-rel').value = '';
+          document.getElementById('flt-quality').value = '';
+          document.getElementById('flt-from').value = '';
+          document.getElementById('flt-to').value = '';
+          document.getElementById('flt-sort').value = 'desc';
+          currentPage = 1;
+          loadResponses();
+        });
+
+        document.getElementById('btn-prev-page').addEventListener('click', function () {
+          if (currentPage > 1) {
+            currentPage -= 1;
+            loadResponses();
+          }
+        });
+
+        document.getElementById('btn-next-page').addEventListener('click', function () {
+          if (currentPage < totalPages) {
+            currentPage += 1;
+            loadResponses();
+          }
+        });
+
+        document.getElementById('btn-export-readable').addEventListener('click', function () {
+          const qs = getFilterQueryString(false);
+          window.location.href = `/admin/api/attachment-test/export?format=readable${qs ? '&' + qs : ''}`;
+        });
+
+        document.getElementById('btn-export-raw').addEventListener('click', function () {
+          const qs = getFilterQueryString(false);
+          window.location.href = `/admin/api/attachment-test/export?format=raw${qs ? '&' + qs : ''}`;
+        });
+
+        document.getElementById('btn-close-detail').addEventListener('click', closeDetailModal);
+        document.getElementById('btn-close-detail-bottom').addEventListener('click', closeDetailModal);
+        document.getElementById('detail-modal').addEventListener('click', function (e) {
+          if (e.target === this) closeDetailModal();
+        });
+        document.getElementById('btn-delete-in-modal').addEventListener('click', function () {
+          if (activeDetailId) confirmAndDelete(activeDetailId);
+        });
+
+        loadStats();
+        loadResponses();
+      })();
+    </script>
+  </body>
+</html>

@@ -9,11 +9,13 @@ conn.on('ready', () => {
     cd /opt/my-website
     
     echo "--- 1. Fetching latest changes from GitHub ---"
+    if [ -f ".env" ]; then cp .env /tmp/.env.mywebsite.bak; fi
     git fetch origin
     
     echo "--- 2. Resetting local workspace to match origin/main ---"
     git reset --hard origin/main
     git clean -fd
+    if [ -f "/tmp/.env.mywebsite.bak" ]; then cp /tmp/.env.mywebsite.bak .env; rm -f /tmp/.env.mywebsite.bak; fi
     
     echo "--- 3. Restarting Service ---"
     sudo systemctl restart mywebsite
